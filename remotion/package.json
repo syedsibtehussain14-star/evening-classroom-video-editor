@@ -1,0 +1,23 @@
+{
+  "name": "claude-video-editor-remotion",
+  "version": "1.0.0",
+  "description": "Remotion studio for programmatic kinetic captions, titles, and motion graphics",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/captions": "^4.0.548",
+    "@remotion/cli": "^4.0.548",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.8.0"
+  }
+}

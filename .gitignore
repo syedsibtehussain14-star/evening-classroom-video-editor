@@ -1,0 +1,30 @@
+# Python & Node environments
+.venv-whisper/
+__pycache__/
+*.pyc
+node_modules/
+.hyperframes/
+
+# Render caches & verification frames
+.cache/
+remotion/.remotion/
+
+# Large raw footage, episode renders, and final exports
+Export/
+Raw photages/Video/*.MOV
+Raw photages/Video/*.mov
+Raw photages/Video/*.mp4
+Raw photages/Video/v3_broll/
+Raw photages/Sounds/Mic Recorded Audio/*.aac
+Raw photages/Sounds/Mic Recorded Audio/*.wav
+Raw photages/vector animatons/
+Raw photages/Images/*.png
+Raw photages/Images/*.jpg
+References/*.mp4
+References/*.pdf
+tools/
+
+# OS metadata
+desktop.ini
+Thumbs.db
+.DS_Store

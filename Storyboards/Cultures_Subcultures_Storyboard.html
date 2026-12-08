@@ -1,0 +1,1746 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Storyboard Review — Cultures, Subcultures &amp; Countercultures (Crash Course Sociology — Urdu)</title>
+  <style>
+    :root {
+      --navy: #16324F;
+      --surface: #0F172A;
+      --bg: #080E1A;
+      --card: #111C33;
+      --border: rgba(248, 250, 252, 0.12);
+      --ink: #F8FAFC;
+      --slate: #CBD5E1;
+      --muted: #94A3B8;
+      --coral: #E6483C;
+      --cyan: #38BDF8;
+      --amber: #FACC15;
+      --lime: #A3E635;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      background: radial-gradient(circle at top right, #16324F 0%, var(--bg) 52%);
+      color: var(--ink);
+      line-height: 1.5;
+      padding: 28px 24px 80px;
+    }
+    .container { max-width: 1240px; margin: 0 auto; }
+
+    .hero {
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--coral);
+      border-radius: 18px;
+      padding: 24px 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    .eyebrow {
+      display: inline-block;
+      background: var(--coral);
+      color: var(--ink);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+    h1 { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; }
+    .sub { color: var(--slate); font-size: 14px; margin-top: 4px; }
+
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .stat-box {
+      background: rgba(22, 50, 79, 0.45);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    .stat-k { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+    .stat-v { font-size: 18px; font-weight: 800; color: var(--cyan); margin-top: 2px; }
+    .stat-v.amber { color: var(--amber); }
+    .stat-v.lime { color: var(--lime); }
+
+    .swatches { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 12px; color: var(--slate); }
+    .swatch { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.05); padding: 4px 10px; border-radius: 999px; border: 1px solid var(--border); }
+    .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+
+    .toolbar {
+      position: sticky;
+      top: 10px;
+      z-index: 20;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(15, 23, 42, 0.94);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      border-radius: 14px;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+    }
+    .toolbar-group { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .filter-btn, .action-btn {
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .filter-btn.active { background: var(--cyan); color: #081221; border-color: var(--cyan); }
+    .action-btn.primary { background: var(--lime); color: #0b1605; border-color: var(--lime); }
+    .action-btn.export { background: var(--amber); color: #1f1702; border-color: var(--amber); }
+    .search-box {
+      background: rgba(0, 0, 0, 0.3);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      min-width: 220px;
+    }
+
+    .outtakes-panel {
+      background: rgba(230, 72, 60, 0.08);
+      border: 1px solid rgba(230, 72, 60, 0.35);
+      border-radius: 14px;
+      padding: 14px 18px;
+      margin-bottom: 22px;
+    }
+    .outtakes-panel summary { cursor: pointer; font-weight: 700; color: #FCA5A5; font-size: 14px; }
+    .outtakes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 10px; margin-top: 12px; font-size: 13px; color: var(--slate); }
+    .outtake-item { background: rgba(15, 23, 42, 0.7); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; }
+
+    .beats-list { display: flex; flex-direction: column; gap: 18px; }
+    .beat-card {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: border-color 0.2s ease;
+    }
+    .beat-card[data-status="approved"] { border-color: rgba(163, 230, 53, 0.55); }
+    .beat-card[data-status="rejected"] { border-color: rgba(230, 72, 60, 0.65); opacity: 0.85; }
+
+    .beat-media { position: relative; background: #000; min-height: 200px; display: flex; align-items: stretch; }
+    .beat-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .media-overlay-top {
+      position: absolute; top: 10px; left: 10px; right: 10px;
+      display: flex; justify-content: space-between; align-items: center; gap: 6px;
+    }
+    .media-overlay-bottom { position: absolute; bottom: 10px; left: 10px; }
+    .beat-id {
+      background: var(--coral); color: var(--ink); font-weight: 800; font-size: 12px;
+      padding: 4px 9px; border-radius: 6px;
+    }
+    .tc-pill, .clip-pill {
+      background: rgba(15, 23, 42, 0.86); color: var(--ink); font-size: 11px; font-weight: 600;
+      padding: 4px 8px; border-radius: 6px; border: 1px solid rgba(255,255,255,0.16);
+    }
+
+    .beat-body { padding: 18px 20px; display: flex; flex-direction: column; gap: 12px; }
+    .beat-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+    .section-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--cyan); }
+    .beat-title { font-size: 18px; font-weight: 800; margin-top: 2px; }
+
+    .status-badge {
+      font-size: 11px; font-weight: 800; letter-spacing: 0.06em; padding: 4px 10px; border-radius: 999px;
+      background: rgba(148, 163, 184, 0.2); color: var(--slate); border: 1px solid var(--border);
+    }
+    .beat-card[data-status="approved"] .status-badge { background: rgba(163, 230, 53, 0.18); color: var(--lime); border-color: rgba(163, 230, 53, 0.5); }
+    .beat-card[data-status="rejected"] .status-badge { background: rgba(230, 72, 60, 0.2); color: #FCA5A5; border-color: rgba(230, 72, 60, 0.55); }
+
+    .spoken-box {
+      background: rgba(15, 23, 42, 0.65); border: 1px solid var(--border); border-left: 3px solid var(--cyan);
+      border-radius: 10px; padding: 12px 14px;
+    }
+    .box-label { font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; margin-bottom: 4px; }
+    .spoken-text { font-size: 14px; color: var(--ink); }
+    .dropped-note { font-size: 12px; color: var(--muted); margin-top: 6px; }
+
+    .cues-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .cue-item { background: rgba(255,255,255,0.03); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; }
+    .cue-wide { grid-column: 1 / -1; }
+    .cue-label { display: block; font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 700; }
+    .cue-val { display: block; font-size: 13px; color: var(--slate); margin-top: 2px; }
+    .graphic-cue { color: var(--amber); font-weight: 500; }
+
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 11px; font-weight: 700; }
+    .badge-coral { background: rgba(230, 72, 60, 0.22); color: #FCA5A5; border: 1px solid rgba(230, 72, 60, 0.5); }
+    .badge-slate { background: rgba(148, 163, 184, 0.16); color: var(--slate); }
+
+    .cuts-details { font-size: 12px; color: var(--muted); }
+    .cuts-details summary { cursor: pointer; font-weight: 600; }
+    .cuts-list { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .cut-pill { background: rgba(56, 189, 248, 0.12); color: var(--cyan); border: 1px solid rgba(56, 189, 248, 0.3); border-radius: 6px; padding: 2px 7px; font-family: monospace; font-size: 11px; }
+
+    .review-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: stretch; border-top: 1px solid var(--border); padding-top: 12px; }
+    .btn-group { display: flex; gap: 6px; align-items: center; }
+    .btn { border: 1px solid var(--border); background: rgba(255,255,255,0.06); color: var(--ink); padding: 7px 12px; border-radius: 8px; font-size: 12px; font-weight: 700; cursor: pointer; }
+    .btn-approve:hover, .beat-card[data-status="approved"] .btn-approve { background: var(--lime); color: #091303; border-color: var(--lime); }
+    .btn-reject:hover, .beat-card[data-status="rejected"] .btn-reject { background: var(--coral); color: #fff; border-color: var(--coral); }
+    .notes-wrap { flex: 1; min-width: 240px; }
+    .notes-input {
+      width: 100%; min-height: 36px; resize: vertical; background: rgba(0, 0, 0, 0.3);
+      border: 1px solid var(--border); border-radius: 8px; color: var(--ink);
+      padding: 7px 10px; font-size: 12px; font-family: inherit;
+    }
+
+    .toast {
+      position: fixed; bottom: 20px; right: 20px; background: var(--surface); border: 1px solid var(--cyan);
+      color: var(--ink); padding: 10px 16px; border-radius: 10px; font-size: 13px; font-weight: 600;
+      display: none; z-index: 50; box-shadow: 0 12px 30px rgba(0,0,0,0.5);
+    }
+
+    @media (max-width: 900px) {
+      .beat-card { grid-template-columns: 1fr; }
+      .beat-media { height: 220px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="hero-top">
+        <div>
+          <span class="eyebrow">Storyboard Review Dashboard</span>
+          <h1>Cultures, Subcultures &amp; Countercultures (Crash Course Sociology — Urdu)</h1>
+          <p class="sub">Derived from <code>Brand Kit/brand-kit.md</code> · Crash Course Style Concept Cards &amp; Callouts (No Full Subtitles) · Clean A-Roll + SFX (No Music)</p>
+        </div>
+      </div>
+
+      <div class="stats-row">
+        <div class="stat-box">
+          <div class="stat-k">Raw Footage (3 Clips)</div>
+          <div class="stat-v amber">41.8 min (2506s)</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-k">Planned Tight Edit</div>
+          <div class="stat-v lime">11m 36s (287 cuts)</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-k">Delivery Spec</div>
+          <div class="stat-v">1920×1080 · 30 fps</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-k">Audio Target</div>
+          <div class="stat-v">-14.0 LUFS · HP 80Hz</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-k">Review Progress</div>
+          <div class="stat-v" id="progressStat">0 / 21 Approved</div>
+        </div>
+      </div>
+
+      <div class="swatches">
+        <span>Brand Kit Palette:</span>
+        <span class="swatch"><i class="dot" style="background:#16324F"></i>Navy #16324F</span>
+        <span class="swatch"><i class="dot" style="background:#0F172A"></i>Surface #0F172A</span>
+        <span class="swatch"><i class="dot" style="background:#E6483C"></i>Coral #E6483C</span>
+        <span class="swatch"><i class="dot" style="background:#38BDF8"></i>Cyan #38BDF8</span>
+        <span class="swatch"><i class="dot" style="background:#FACC15"></i>Amber #FACC15</span>
+        <span class="swatch"><i class="dot" style="background:#A3E635"></i>Lime #A3E635</span>
+      </div>
+    </header>
+
+    <div class="toolbar">
+      <div class="toolbar-group">
+        <button class="filter-btn active" onclick="setFilter('all', this)">All (21)</button>
+        <button class="filter-btn" onclick="setFilter('pending', this)">Pending</button>
+        <button class="filter-btn" onclick="setFilter('approved', this)">Approved</button>
+        <button class="filter-btn" onclick="setFilter('rejected', this)">Rejected</button>
+        <input class="search-box" type="search" id="searchInput" placeholder="Search beats, keywords, quotes..." oninput="applyFilters()" />
+      </div>
+      <div class="toolbar-group">
+        <button class="action-btn primary" onclick="approveAll()">✓ Approve All Remaining</button>
+        <button class="action-btn export" onclick="exportFeedback()">📋 Copy Review JSON</button>
+      </div>
+    </div>
+
+    <details class="outtakes-panel">
+      <summary>✂ Removed Dead Air, Retakes &amp; Off-Camera Interruptions Log (~30m 09s removed)</summary>
+      <div class="outtakes-grid">
+        <div class="outtake-item"><strong>IMG_6799.MOV (344.0s → 89.2s kept)</strong><br/>Removed 0.00–1.18s ("Action"), ~237s reading pauses, #003/#007/#009 false starts, #027-028 duplicate take, #048 alternate sponsor joke.</div>
+        <div class="outtake-item"><strong>IMG_6800.MOV (943.0s → 273.6s kept)</strong><br/>Removed ~629s reading pauses, incomplete High Culture false start (102–107s), duplicate Maula Jatt take (238–244s), and 928.6–942.7s BTS banter ("Ye thoda ghatiya bolna padega / Clap cut hua").</div>
+        <div class="outtake-item"><strong>IMG_6801.MOV (1219.0s → 329.4s kept)</strong><br/>Removed ~817s pauses, 112.1–121.8s ("Mehdi darwaza band kar do"), 492.4–525.0s ("Aap ne light change toh nahi ki thi?"), 566.5–570.6s ("Band karo! Maine kaha band karo!"), 1035–1052s &amp; 1130–1132s ("Aakhri line"), 1218s ("Shukriya bhai").</div>
+      </div>
+    </details>
+
+    <main class="beats-list" id="beatsList">
+      
+    <article class="beat-card" data-beat="B01" data-status="pending">
+      <div class="beat-media">
+        <img src="thumbs/B01.jpg" alt="B01 preview frame" loading="lazy" />
+        <div class="media-overlay-top">
+          <span class="beat-id">B01</span>
+          <span class="tc-pill">00:00.00 → 00:19.78 (19.78s)</span>
+        </div>
+        <div class="media-overlay-bottom">
+          <span class="clip-pill">IMG_6799.MOV · 10 cuts</span>
+        </div>
+      </div>
+
+      <div class="beat-body">
+        <div class="beat-header">
+          <div>
+            <div class="section-label">01 · Hook &amp; Recap</div>
+            <h2 class="beat-title">Duniya Mein Kitne Cultures Hain?</h2>
+          </div>
+          <div class="status-badge" data-status-label>PENDING</div>
+        </div>
+
+        <div class="spoken-box">
+          <div class="box-label">Spoken Lines (Clean Take)</div>
+          <p class="spoken-text">Duniya mein kitne cultures hain? Humne un cheezon par kaafi baat ki hai jo culture ko culture banati hain — jaise ke norms, symbols aur languages. Lekin humne waqai mein ye discuss nahi kiya ke aap in chhoti chhoti cheezon ko mila kar kaise kehte hain ke ye cheezein aapas mein juri hui hain aur ye cheezein aik doosre se alag — yaani kaunsi cheez Culture A hai aur kaunsi cheez Culture B.</p>
+          <p class="dropped-note">✂ <strong>Trimmed:</strong> Dropped #000-001 (&#x27;Action&#x27;), #003 (&#x27;Humne in cheezon par&#x27; false start), #007 &amp; #009 stumbles.</p>
+        </div>
+
+        <div class="cues-grid">
+          <div class="cue-item">
+            <span class="cue-label">Punch-In Zoom</span>
+            <span class="cue-val">Tier 1 (1.00x Wide) -&gt; Tier 2 (1.18x Punch on &#x27;Culture A vs B&#x27;)</span>
+          </div>
+          <div class="cue-item">
+            <span class="cue-label">Transition Out</span>
+            <span class="cue-val"><span class="badge badge-slate">Cut</span></span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Motion Graphic / Concept Card (Crash Course Style)</span>
+            <span class="cue-val graphic-cue">Opening Title Lockup (Remotion/HyperFrames): &#x27;CULTURE &amp; SUBCULTURES&#x27; + Keyword Badges: &#x27;NORMS · SYMBOLS · LANGUAGES&#x27; + Split &#x27;CULTURE A | CULTURE B&#x27;</span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Audio &amp; SFX (-14.0 LUFS Dialogue)</span>
+            <span class="cue-val">Title Pop (-18 dBFS) at 00:02</span>
+          </div>
+        </div>
+
+        <details class="cuts-details">
+          <summary>Exact Source Cut Intervals (10 segments · 4.48s -&gt; 59.74s)</summary>
+          <div class="cuts-list"><span class="cut-pill">4.48–5.96s</span> <span class="cut-pill">12.25–15.49s</span> <span class="cut-pill">19.55–22.01s</span> <span class="cut-pill">28.22–30.48s</span> <span class="cut-pill">41.21–44.10s</span> <span class="cut-pill">50.78–52.64s</span> <span class="cut-pill">53.07–54.82s</span> <span class="cut-pill">55.33–55.88s</span> <span class="cut-pill">56.23–57.90s</span> <span class="cut-pill">58.12–59.74s</span></div>
+        </details>
+
+        <div class="review-bar">
+          <div class="btn-group">
+            <button type="button" class="btn btn-approve" onclick="setStatus('B01', 'approved')">✓ Approve</button>
+            <button type="button" class="btn btn-reject" onclick="setStatus('B01', 'rejected')">✕ Reject</button>
+            <button type="button" class="btn btn-reset" onclick="setStatus('B01', 'pending')">↺ Reset</button>
+          </div>
+          <div class="notes-wrap">
+            <textarea class="notes-input" placeholder="Add revision notes for B01 (e.g., tweak card wording, keep/cut a line, change zoom)..." oninput="setNote('B01', this.value)"></textarea>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="beat-card" data-beat="B02" data-status="pending">
+      <div class="beat-media">
+        <img src="thumbs/B02.jpg" alt="B02 preview frame" loading="lazy" />
+        <div class="media-overlay-top">
+          <span class="beat-id">B02</span>
+          <span class="tc-pill">00:19.78 → 00:52.57 (32.79s)</span>
+        </div>
+        <div class="media-overlay-bottom">
+          <span class="clip-pill">IMG_6799.MOV · 14 cuts</span>
+        </div>
+      </div>
+
+      <div class="beat-body">
+        <div class="beat-header">
+          <div>
+            <div class="section-label">01 · Hook &amp; Recap</div>
+            <h2 class="beat-title">Culture Ke Rules &amp; Background</h2>
+          </div>
+          <div class="status-badge" data-status-label>PENDING</div>
+        </div>
+
+        <div class="spoken-box">
+          <div class="box-label">Spoken Lines (Clean Take)</div>
+          <p class="spoken-text">Toh aakhir culture ke rules kya hain? Culture sirf nationality ya zubaan jo aap bolte hain us tak mehdood nahi. Aap aur koi doosra shakhs aik hi mulk mein reh sakte hain aur aik hi zubaan bol sakte hain, lekin phir bhi aisa ho sakta hai ke aap dono ke cultural backgrounds bilkul mukhtalif hon. Toh duniya mein cultures ki ikhtiyar shuda taadad nahi hai aur na hi kabhi hogi. Lekin is ka matlab ye nahi ke hum kisi culture ko recognize nahi kar sakte, ya cultural patterns aur cultural change ko samajh nahi sakte, ya ye nahi soch sakte ke mukhtalif cultures society ko chalane mein kis tarah apna hissa ada karte hain.</p>
+          <p class="dropped-note">✂ <strong>Trimmed:</strong> Dropped #027-028 repeated take (&#x27;cultural patterns aur cultural change&#x27;), #029 (&#x27;Okay&#x27;).</p>
+        </div>
+
+        <div class="cues-grid">
+          <div class="cue-item">
+            <span class="cue-label">Punch-In Zoom</span>
+            <span class="cue-val">Tier 2 (1.18x Medium) -&gt; Tier 1 (1.00x Wide) on &#x27;Duniya mein taadad nahi&#x27;</span>
+          </div>
+          <div class="cue-item">
+            <span class="cue-label">Transition Out</span>
+            <span class="cue-val"><span class="badge badge-coral">Diagonal Stripe Wipe (0.45s)</span></span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Motion Graphic / Concept Card (Crash Course Style)</span>
+            <span class="cue-val graphic-cue">Lower Third Topic Tag: &#x27;BEYOND NATIONALITY &amp; LANGUAGE&#x27; + Callout Pill: &#x27;NO FIXED COUNT&#x27;</span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Audio &amp; SFX (-14.0 LUFS Dialogue)</span>
+            <span class="cue-val">Whoosh (-16 dBFS) into Beat 03</span>
+          </div>
+        </div>
+
+        <details class="cuts-details">
+          <summary>Exact Source Cut Intervals (14 segments · 66.42s -&gt; 191.57s)</summary>
+          <div class="cuts-list"><span class="cut-pill">66.42–68.28s</span> <span class="cut-pill">75.74–79.98s</span> <span class="cut-pill">90.42–93.55s</span> <span class="cut-pill">93.91–95.61s</span> <span class="cut-pill">106.62–110.70s</span> <span class="cut-pill">129.07–132.40s</span> <span class="cut-pill">135.00–135.62s</span> <span class="cut-pill">135.95–136.74s</span> <span class="cut-pill">142.62–146.46s</span> <span class="cut-pill">152.31–155.03s</span> <span class="cut-pill">155.55–156.58s</span> <span class="cut-pill">180.89–182.28s</span> <span class="cut-pill">186.96–188.04s</span> <span class="cut-pill">188.62–191.57s</span></div>
+        </details>
+
+        <div class="review-bar">
+          <div class="btn-group">
+            <button type="button" class="btn btn-approve" onclick="setStatus('B02', 'approved')">✓ Approve</button>
+            <button type="button" class="btn btn-reject" onclick="setStatus('B02', 'rejected')">✕ Reject</button>
+            <button type="button" class="btn btn-reset" onclick="setStatus('B02', 'pending')">↺ Reset</button>
+          </div>
+          <div class="notes-wrap">
+            <textarea class="notes-input" placeholder="Add revision notes for B02 (e.g., tweak card wording, keep/cut a line, change zoom)..." oninput="setNote('B02', this.value)"></textarea>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="beat-card" data-beat="B03" data-status="pending">
+      <div class="beat-media">
+        <img src="thumbs/B03.jpg" alt="B03 preview frame" loading="lazy" />
+        <div class="media-overlay-top">
+          <span class="beat-id">B03</span>
+          <span class="tc-pill">00:53.02 → 01:17.38 (24.36s)</span>
+        </div>
+        <div class="media-overlay-bottom">
+          <span class="clip-pill">IMG_6799.MOV · 10 cuts</span>
+        </div>
+      </div>
+
+      <div class="beat-body">
+        <div class="beat-header">
+          <div>
+            <div class="section-label">02 · Social Class &amp; Taste</div>
+            <h2 class="beat-title">Everyday Pakistani Cultural Contrasts</h2>
+          </div>
+          <div class="status-badge" data-status-label>PENDING</div>
+        </div>
+
+        <div class="spoken-box">
+          <div class="box-label">Spoken Lines (Clean Take)</div>
+          <p class="spoken-text">Kya aap apna farigh waqt kisi cricket match ko dekhne mein guzarte hain ya kisi art gallery mein painting exhibition dekhne mein? Kya aap Jeeto Pakistan dekhna pasand karte hain ya koi sanjeeda literary drama jaisa ke &#x27;Jo Bichar Gaye&#x27;? Kya aap kapray Sunday Bazaar ya Anarkali se lena pasand karte hain ya kisi high-end designer brand jaise Sana Safinaz, Republic wagaira? (Yahan main ye bata doon ke unhon ne humein abhi sponsor nahi kiya!)</p>
+          <p class="dropped-note">✂ <strong>Trimmed:</strong> Dropped #036 (&#x27;Jeeto Pakistan&#x27; false start), #038 (&#x27;sanjeeda&#x27; false start), #042, #044, #048 (alt sponsor joke).</p>
+        </div>
+
+        <div class="cues-grid">
+          <div class="cue-item">
+            <span class="cue-label">Punch-In Zoom</span>
+            <span class="cue-val">Tier 2 (1.18x) alternating with Tier 3 (1.32x Punch on sponsor aside)</span>
+          </div>
+          <div class="cue-item">
+            <span class="cue-label">Transition Out</span>
+            <span class="cue-val"><span class="badge badge-slate">Cut</span></span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Motion Graphic / Concept Card (Crash Course Style)</span>
+            <span class="cue-val graphic-cue">3x Split Comparison Cards (HyperFrames): &#x27;CRICKET vs ART GALLERY&#x27;, &#x27;JEETO PAKISTAN vs JO BICHAR GAYE&#x27;, &#x27;ANARKALI vs DESIGNER BRANDS&#x27; + Coral Aside Tag: &#x27;NOT SPONSORED&#x27;</span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Audio &amp; SFX (-14.0 LUFS Dialogue)</span>
+            <span class="cue-val">Soft Pop (-18 dBFS) on each contrast pair</span>
+          </div>
+        </div>
+
+        <details class="cuts-details">
+          <summary>Exact Source Cut Intervals (10 segments · 205.50s -&gt; 276.94s)</summary>
+          <div class="cuts-list"><span class="cut-pill">205.50–206.69s</span> <span class="cut-pill">209.05–211.33s</span> <span class="cut-pill">217.26–220.47s</span> <span class="cut-pill">236.85–239.24s</span> <span class="cut-pill">243.12–245.08s</span> <span class="cut-pill">245.88–246.67s</span> <span class="cut-pill">248.41–249.92s</span> <span class="cut-pill">258.63–262.08s</span> <span class="cut-pill">267.26–270.64s</span> <span class="cut-pill">272.73–276.94s</span></div>
+        </details>
+
+        <div class="review-bar">
+          <div class="btn-group">
+            <button type="button" class="btn btn-approve" onclick="setStatus('B03', 'approved')">✓ Approve</button>
+            <button type="button" class="btn btn-reject" onclick="setStatus('B03', 'rejected')">✕ Reject</button>
+            <button type="button" class="btn btn-reset" onclick="setStatus('B03', 'pending')">↺ Reset</button>
+          </div>
+          <div class="notes-wrap">
+            <textarea class="notes-input" placeholder="Add revision notes for B03 (e.g., tweak card wording, keep/cut a line, change zoom)..." oninput="setNote('B03', this.value)"></textarea>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="beat-card" data-beat="B04" data-status="pending">
+      <div class="beat-media">
+        <img src="thumbs/B04.jpg" alt="B04 preview frame" loading="lazy" />
+        <div class="media-overlay-top">
+          <span class="beat-id">B04</span>
+          <span class="tc-pill">01:17.38 → 01:29.67 (12.29s)</span>
+        </div>
+        <div class="media-overlay-bottom">
+          <span class="clip-pill">IMG_6799.MOV · 7 cuts</span>
+        </div>
+      </div>
+
+      <div class="beat-body">
+        <div class="beat-header">
+          <div>
+            <div class="section-label">02 · Social Class &amp; Taste</div>
+            <h2 class="beat-title">Social Class Bridge</h2>
+          </div>
+          <div class="status-badge" data-status-label>PENDING</div>
+        </div>
+
+        <div class="spoken-box">
+          <div class="box-label">Spoken Lines (Clean Take)</div>
+          <p class="spoken-text">Cultural patterns ke darmiyan farq karne ka bas aik hi maqsad hai, bas aik hi tareeqa hai — aur wo hai Social Class. Cultural patterns ke in tareeqon mein farq talaash karne ke ahem tareeqon mein se aik hai: Social Class.</p>
+          <p class="dropped-note">✂ <strong>Trimmed:</strong> Dropped #049-051 fragmented restarts, #056 (&#x27;Culture&#x27; false start), #060-061 end breath.</p>
+        </div>
+
+        <div class="cues-grid">
+          <div class="cue-item">
+            <span class="cue-label">Punch-In Zoom</span>
+            <span class="cue-val">Tier 3 (1.32x Tight Keyword Punch on &#x27;SOCIAL CLASS&#x27;)</span>
+          </div>
+          <div class="cue-item">
+            <span class="cue-label">Transition Out</span>
+            <span class="cue-val"><span class="badge badge-slate">Cut (seamless bridge to IMG_6800)</span></span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Motion Graphic / Concept Card (Crash Course Style)</span>
+            <span class="cue-val graphic-cue">Hero Concept Card (HyperFrames): &#x27;SOCIAL CLASS&#x27; (Coral badge + Cyan underline accent)</span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Audio &amp; SFX (-14.0 LUFS Dialogue)</span>
+            <span class="cue-val">Impact Pop (-17 dBFS)</span>
+          </div>
+        </div>
+
+        <details class="cuts-details">
+          <summary>Exact Source Cut Intervals (7 segments · 305.78s -&gt; 338.63s)</summary>
+          <div class="cuts-list"><span class="cut-pill">305.78–309.08s</span> <span class="cut-pill">311.86–313.11s</span> <span class="cut-pill">314.47–315.45s</span> <span class="cut-pill">319.04–320.44s</span> <span class="cut-pill">330.90–333.89s</span> <span class="cut-pill">335.49–336.99s</span> <span class="cut-pill">337.75–338.63s</span></div>
+        </details>
+
+        <div class="review-bar">
+          <div class="btn-group">
+            <button type="button" class="btn btn-approve" onclick="setStatus('B04', 'approved')">✓ Approve</button>
+            <button type="button" class="btn btn-reject" onclick="setStatus('B04', 'rejected')">✕ Reject</button>
+            <button type="button" class="btn btn-reset" onclick="setStatus('B04', 'pending')">↺ Reset</button>
+          </div>
+          <div class="notes-wrap">
+            <textarea class="notes-input" placeholder="Add revision notes for B04 (e.g., tweak card wording, keep/cut a line, change zoom)..." oninput="setNote('B04', this.value)"></textarea>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="beat-card" data-beat="B05" data-status="pending">
+      <div class="beat-media">
+        <img src="thumbs/B05.jpg" alt="B05 preview frame" loading="lazy" />
+        <div class="media-overlay-top">
+          <span class="beat-id">B05</span>
+          <span class="tc-pill">01:29.67 → 02:15.88 (46.22s)</span>
+        </div>
+        <div class="media-overlay-bottom">
+          <span class="clip-pill">IMG_6800.MOV · 15 cuts</span>
+        </div>
+      </div>
+
+      <div class="beat-body">
+        <div class="beat-header">
+          <div>
+            <div class="section-label">03 · High vs Low Culture</div>
+            <h2 class="beat-title">High Culture vs Low / Popular Culture</h2>
+          </div>
+          <div class="status-badge" data-status-label>PENDING</div>
+        </div>
+
+        <div class="spoken-box">
+          <div class="box-label">Spoken Lines (Clean Take)</div>
+          <p class="spoken-text">Kyunki haan, class culture par asar dalti hai aur culture class par. Toh culture ko dekhne ka aik tareeqa Low Culture aur High Culture hai. Main samajh raha hoon ke ye terms sunne mein zara ajeeb lagti hain — lekin main ye wazeh kar doon ke High Culture ka matlab qat&#x27;an ye behtar culture nahi hai, balkay ye aik aisa culture hai jo society ki elite follow karti hai. Haqeeqat mein jis ko Low Culture kaha jata hai, usay Popular Culture bhi kehte hain — cultural behaviors and ideas that are popular with most people in a society. Jabke High Culture un cultural patterns ko kehte hain jo society ki elite ko numaya karte hain.</p>
+          <p class="dropped-note">✂ <strong>Trimmed:</strong> Dropped #002 (&#x27;terms&#x27; false start), #016-017 (&#x27;Doosri taraf High Culture&#x27; incomplete take).</p>
+        </div>
+
+        <div class="cues-grid">
+          <div class="cue-item">
+            <span class="cue-label">Punch-In Zoom</span>
+            <span class="cue-val">Tier 1 (1.00x) -&gt; Tier 2 (1.18x on clarification) -&gt; Tier 1 (1.00x)</span>
+          </div>
+          <div class="cue-item">
+            <span class="cue-label">Transition Out</span>
+            <span class="cue-val"><span class="badge badge-coral">Diagonal Stripe Wipe (0.45s)</span></span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Motion Graphic / Concept Card (Crash Course Style)</span>
+            <span class="cue-val graphic-cue">Two-Column Definition Card (HyperFrames): &#x27;POPULAR / LOW CULTURE&#x27; (majority behaviors) vs &#x27;HIGH CULTURE&#x27; (elite cultural patterns)</span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Audio &amp; SFX (-14.0 LUFS Dialogue)</span>
+            <span class="cue-val">Whoosh (-16 dBFS) + Card Pop (-18 dBFS)</span>
+          </div>
+        </div>
+
+        <details class="cuts-details">
+          <summary>Exact Source Cut Intervals (15 segments · 2.93s -&gt; 120.55s)</summary>
+          <div class="cuts-list"><span class="cut-pill">2.93–6.86s</span> <span class="cut-pill">14.00–17.68s</span> <span class="cut-pill">26.46–29.41s</span> <span class="cut-pill">42.61–45.34s</span> <span class="cut-pill">45.60–47.39s</span> <span class="cut-pill">47.73–48.28s</span> <span class="cut-pill">48.56–52.31s</span> <span class="cut-pill">64.10–66.69s</span> <span class="cut-pill">67.80–69.70s</span> <span class="cut-pill">70.13–71.14s</span> <span class="cut-pill">71.32–73.83s</span> <span class="cut-pill">82.20–83.85s</span> <span class="cut-pill">84.95–95.15s</span> <span class="cut-pill">97.69–99.98s</span> <span class="cut-pill">115.85–120.55s</span></div>
+        </details>
+
+        <div class="review-bar">
+          <div class="btn-group">
+            <button type="button" class="btn btn-approve" onclick="setStatus('B05', 'approved')">✓ Approve</button>
+            <button type="button" class="btn btn-reject" onclick="setStatus('B05', 'rejected')">✕ Reject</button>
+            <button type="button" class="btn btn-reset" onclick="setStatus('B05', 'pending')">↺ Reset</button>
+          </div>
+          <div class="notes-wrap">
+            <textarea class="notes-input" placeholder="Add revision notes for B05 (e.g., tweak card wording, keep/cut a line, change zoom)..." oninput="setNote('B05', this.value)"></textarea>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="beat-card" data-beat="B06" data-status="pending">
+      <div class="beat-media">
+        <img src="thumbs/B06.jpg" alt="B06 preview frame" loading="lazy" />
+        <div class="media-overlay-top">
+          <span class="beat-id">B06</span>
+          <span class="tc-pill">02:16.34 → 02:49.68 (33.34s)</span>
+        </div>
+        <div class="media-overlay-bottom">
+          <span class="clip-pill">IMG_6800.MOV · 14 cuts</span>
+        </div>
+      </div>
+
+      <div class="beat-body">
+        <div class="beat-header">
+          <div>
+            <div class="section-label">03 · High vs Low Culture</div>
+            <h2 class="beat-title">Lux Style Awards vs Lit Fest · Maula Jatt vs Joyland</h2>
+          </div>
+          <div class="status-badge" data-status-label>PENDING</div>
+        </div>
+
+        <div class="spoken-box">
+          <div class="box-label">Spoken Lines (Clean Take)</div>
+          <p class="spoken-text">Aap Low Culture aur High Culture ko aise samajh sakte hain jaise Lux Style Awards jismein hoti hai Viewer&#x27;s Choice versus koi serious Literary Festival. Sochein ke film &#x27;The Legend of Maula Jatt&#x27; kisi literary art festival mein artistic film hone ka award na jeet paati, lekin wo aik massive blockbuster thi aur awam ki pasandeeda film bhi — bohat hi mukhtalif cultures. Ab aap ye bhi dekh sakte hain ke mukhtalif tarah ke cultural patterns kis tarah aik saath kaam karte hain: Maula Jatt aur Joyland society ke different hisson ko engage karte hain, lekin phir bhi ye dono Pakistani media society ke culture ko represent karte hain.</p>
+          <p class="dropped-note">✂ <strong>Trimmed:</strong> Dropped #019 (&#x27;Aa&#x27;), #022 (repeat &#x27;Viewer&#x27;s Choice&#x27;), #026 (&#x27;Sochein film&#x27;), #028 (&#x27;kisi&#x27;), #033 (repeat &#x27;bohat hi mukhtalif movies&#x27;), #036-038 (repeat &amp; early Maula Jatt false start).</p>
+        </div>
+
+        <div class="cues-grid">
+          <div class="cue-item">
+            <span class="cue-label">Punch-In Zoom</span>
+            <span class="cue-val">Tier 2 (1.18x) -&gt; Tier 3 (1.32x on &#x27;Maula Jatt vs Joyland&#x27;)</span>
+          </div>
+          <div class="cue-item">
+            <span class="cue-label">Transition Out</span>
+            <span class="cue-val"><span class="badge badge-coral">Diagonal Stripe Wipe (0.45s)</span></span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Motion Graphic / Concept Card (Crash Course Style)</span>
+            <span class="cue-val graphic-cue">VS Split Cards: &#x27;LUX STYLE AWARDS vs LITERARY FESTIVAL&#x27; &amp; &#x27;THE LEGEND OF MAULA JATT vs JOYLAND&#x27; (both represent Pakistani society)</span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Audio &amp; SFX (-14.0 LUFS Dialogue)</span>
+            <span class="cue-val">Whoosh (-16 dBFS)</span>
+          </div>
+        </div>
+
+        <details class="cuts-details">
+          <summary>Exact Source Cut Intervals (14 segments · 127.58s -&gt; 267.03s)</summary>
+          <div class="cuts-list"><span class="cut-pill">127.58–130.11s</span> <span class="cut-pill">142.17–144.98s</span> <span class="cut-pill">160.24–161.54s</span> <span class="cut-pill">163.73–164.45s</span> <span class="cut-pill">164.64–165.29s</span> <span class="cut-pill">179.77–181.77s</span> <span class="cut-pill">183.52–187.80s</span> <span class="cut-pill">196.07–198.07s</span> <span class="cut-pill">198.31–200.28s</span> <span class="cut-pill">210.32–211.82s</span> <span class="cut-pill">222.65–227.63s</span> <span class="cut-pill">257.27–261.48s</span> <span class="cut-pill">261.92–263.09s</span> <span class="cut-pill">263.80–267.03s</span></div>
+        </details>
+
+        <div class="review-bar">
+          <div class="btn-group">
+            <button type="button" class="btn btn-approve" onclick="setStatus('B06', 'approved')">✓ Approve</button>
+            <button type="button" class="btn btn-reject" onclick="setStatus('B06', 'rejected')">✕ Reject</button>
+            <button type="button" class="btn btn-reset" onclick="setStatus('B06', 'pending')">↺ Reset</button>
+          </div>
+          <div class="notes-wrap">
+            <textarea class="notes-input" placeholder="Add revision notes for B06 (e.g., tweak card wording, keep/cut a line, change zoom)..." oninput="setNote('B06', this.value)"></textarea>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="beat-card" data-beat="B07" data-status="pending">
+      <div class="beat-media">
+        <img src="thumbs/B07.jpg" alt="B07 preview frame" loading="lazy" />
+        <div class="media-overlay-top">
+          <span class="beat-id">B07</span>
+          <span class="tc-pill">02:50.13 → 03:34.42 (44.29s)</span>
+        </div>
+        <div class="media-overlay-bottom">
+          <span class="clip-pill">IMG_6800.MOV · 20 cuts</span>
+        </div>
+      </div>
+
+      <div class="beat-body">
+        <div class="beat-header">
+          <div>
+            <div class="section-label">04 · Mainstream &amp; Subcultures</div>
+            <h2 class="beat-title">Mainstream vs Subcultures: The &#x27;Burger&#x27; Example</h2>
+          </div>
+          <div class="status-badge" data-status-label>PENDING</div>
+        </div>
+
+        <div class="spoken-box">
+          <div class="box-label">Spoken Lines (Clean Take)</div>
+          <p class="spoken-text">Yahan baat aati hai Mainstream Culture ki — un cultural patterns ko kehte hain jo society ke broad ideas ke saath mail khate hon. Aur kisi bhi society mein Subcultures bhi hote hain: cultural patterns that set apart a segment of a society&#x27;s population. Misaal ke taur par &#x27;Burgers&#x27; ko hi le lein: ye aik aisa cultural group hai jo umooman mainstream desi cheezon ko reject karta hai aur western aesthetics, mehengi coffee aur Angrezi bolne ko hi apna shi&#x27;aar samajhta hai. Aap ka branded gym gear, aap ki iced latte aur Netflix ki subscription — ye sab us material culture ka hissa hain jo aap ki aik khaas subculture mein membership ko zahir karte hain.</p>
+          <p class="dropped-note">✂ <strong>Trimmed:</strong> Dropped #044 (&#x27;Mainstream&#x27; false start), #050 (&#x27;Matlab wo patterns&#x27; false start), #057 (&#x27;aur western&#x27; false start), #061 &amp; #064 duplicate takes.</p>
+        </div>
+
+        <div class="cues-grid">
+          <div class="cue-item">
+            <span class="cue-label">Punch-In Zoom</span>
+            <span class="cue-val">Tier 1 (1.00x) -&gt; Tier 2 (1.18x on definition) -&gt; Tier 3 (1.32x punch on &#x27;Gym Gear / Iced Latte / Netflix&#x27;)</span>
+          </div>
+          <div class="cue-item">
+            <span class="cue-label">Transition Out</span>
+            <span class="cue-val"><span class="badge badge-slate">Cut</span></span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Motion Graphic / Concept Card (Crash Course Style)</span>
+            <span class="cue-val graphic-cue">Definition Card: &#x27;MAINSTREAM vs SUBCULTURE&#x27; + Checklist Pop Badges: &#x27;BRANDED GYM GEAR&#x27;, &#x27;ICED LATTE&#x27;, &#x27;NETFLIX&#x27; -&gt; &#x27;MATERIAL CULTURE&#x27;</span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Audio &amp; SFX (-14.0 LUFS Dialogue)</span>
+            <span class="cue-val">3x Quick Soft Pops (-19 dBFS) on list items</span>
+          </div>
+        </div>
+
+        <details class="cuts-details">
+          <summary>Exact Source Cut Intervals (20 segments · 279.87s -&gt; 424.76s)</summary>
+          <div class="cuts-list"><span class="cut-pill">279.87–282.08s</span> <span class="cut-pill">296.90–298.79s</span> <span class="cut-pill">299.13–300.40s</span> <span class="cut-pill">301.29–303.64s</span> <span class="cut-pill">308.91–311.49s</span> <span class="cut-pill">313.81–318.87s</span> <span class="cut-pill">326.37–329.65s</span> <span class="cut-pill">330.33–332.36s</span> <span class="cut-pill">338.00–339.05s</span> <span class="cut-pill">339.52–340.79s</span> <span class="cut-pill">351.64–353.56s</span> <span class="cut-pill">354.40–357.35s</span> <span class="cut-pill">369.45–371.83s</span> <span class="cut-pill">372.49–375.30s</span> <span class="cut-pill">387.47–389.33s</span> <span class="cut-pill">397.34–398.88s</span> <span class="cut-pill">399.97–400.51s</span> <span class="cut-pill">405.33–406.87s</span> <span class="cut-pill">417.98–420.10s</span> <span class="cut-pill">421.11–424.76s</span></div>
+        </details>
+
+        <div class="review-bar">
+          <div class="btn-group">
+            <button type="button" class="btn btn-approve" onclick="setStatus('B07', 'approved')">✓ Approve</button>
+            <button type="button" class="btn btn-reject" onclick="setStatus('B07', 'rejected')">✕ Reject</button>
+            <button type="button" class="btn btn-reset" onclick="setStatus('B07', 'pending')">↺ Reset</button>
+          </div>
+          <div class="notes-wrap">
+            <textarea class="notes-input" placeholder="Add revision notes for B07 (e.g., tweak card wording, keep/cut a line, change zoom)..." oninput="setNote('B07', this.value)"></textarea>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="beat-card" data-beat="B08" data-status="pending">
+      <div class="beat-media">
+        <img src="thumbs/B08.jpg" alt="B08 preview frame" loading="lazy" />
+        <div class="media-overlay-top">
+          <span class="beat-id">B08</span>
+          <span class="tc-pill">03:34.42 → 03:56.44 (22.01s)</span>
+        </div>
+        <div class="media-overlay-bottom">
+          <span class="clip-pill">IMG_6800.MOV · 12 cuts</span>
+        </div>
+      </div>
+
+      <div class="beat-body">
+        <div class="beat-header">
+          <div>
+            <div class="section-label">04 · Mainstream &amp; Subcultures</div>
+            <h2 class="beat-title">Who Decides What&#x27;s Mainstream? (Power &amp; Norms)</h2>
+          </div>
+          <div class="status-badge" data-status-label>PENDING</div>
+        </div>
+
+        <div class="spoken-box">
+          <div class="box-label">Spoken Lines (Clean Take)</div>
+          <p class="spoken-text">Lekin ye kaun faisla karta hai ke mainstream kya hai aur subculture kya? I mean, ab toh burger lifestyle bhi kaafi mainstream ho chuka hai, zyada tar bare shehron mein ye aam hai. Aam taur par jin cultural groups ke paas sab se zyada taaqat hoti hai aur wo culture mein sab se zyada decision-making kar sakte hain, unhein Norm ya Standard kaha ja sakta hai, aur kam taaqat wale logon ko Subgroup.</p>
+          <p class="dropped-note">✂ <strong>Trimmed:</strong> Dropped #081 (inaudible mumble).</p>
+        </div>
+
+        <div class="cues-grid">
+          <div class="cue-item">
+            <span class="cue-label">Punch-In Zoom</span>
+            <span class="cue-val">Tier 2 (1.18x) -&gt; Tier 3 (1.32x on &#x27;Norm / Standard vs Subgroup&#x27;)</span>
+          </div>
+          <div class="cue-item">
+            <span class="cue-label">Transition Out</span>
+            <span class="cue-val"><span class="badge badge-coral">Diagonal Stripe Wipe (0.45s)</span></span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Motion Graphic / Concept Card (Crash Course Style)</span>
+            <span class="cue-val graphic-cue">Power Dynamic Graphic: &#x27;POWER + DECISION MAKING -&gt; NORM / STANDARD&#x27; vs &#x27;SUBGROUP&#x27;</span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Audio &amp; SFX (-14.0 LUFS Dialogue)</span>
+            <span class="cue-val">Whoosh (-16 dBFS)</span>
+          </div>
+        </div>
+
+        <details class="cuts-details">
+          <summary>Exact Source Cut Intervals (12 segments · 430.21s -&gt; 482.50s)</summary>
+          <div class="cuts-list"><span class="cut-pill">430.21–434.19s</span> <span class="cut-pill">444.38–445.00s</span> <span class="cut-pill">445.34–448.49s</span> <span class="cut-pill">448.89–451.16s</span> <span class="cut-pill">458.38–462.13s</span> <span class="cut-pill">462.67–465.61s</span> <span class="cut-pill">470.01–470.51s</span> <span class="cut-pill">470.87–471.58s</span> <span class="cut-pill">471.96–472.81s</span> <span class="cut-pill">473.68–474.75s</span> <span class="cut-pill">479.85–481.44s</span> <span class="cut-pill">481.92–482.50s</span></div>
+        </details>
+
+        <div class="review-bar">
+          <div class="btn-group">
+            <button type="button" class="btn btn-approve" onclick="setStatus('B08', 'approved')">✓ Approve</button>
+            <button type="button" class="btn btn-reject" onclick="setStatus('B08', 'rejected')">✕ Reject</button>
+            <button type="button" class="btn btn-reset" onclick="setStatus('B08', 'pending')">↺ Reset</button>
+          </div>
+          <div class="notes-wrap">
+            <textarea class="notes-input" placeholder="Add revision notes for B08 (e.g., tweak card wording, keep/cut a line, change zoom)..." oninput="setNote('B08', this.value)"></textarea>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="beat-card" data-beat="B09" data-status="pending">
+      <div class="beat-media">
+        <img src="thumbs/B09.jpg" alt="B09 preview frame" loading="lazy" />
+        <div class="media-overlay-top">
+          <span class="beat-id">B09</span>
+          <span class="tc-pill">03:56.89 → 04:26.92 (30.03s)</span>
+        </div>
+        <div class="media-overlay-bottom">
+          <span class="clip-pill">IMG_6800.MOV · 14 cuts</span>
+        </div>
+      </div>
+
+      <div class="beat-body">
+        <div class="beat-header">
+          <div>
+            <div class="section-label">05 · Pakistan &amp; Melting Pot</div>
+            <h2 class="beat-title">Is Pakistan Really a Melting Pot?</h2>
+          </div>
+          <div class="status-badge" data-status-label>PENDING</div>
+        </div>
+
+        <div class="spoken-box">
+          <div class="box-label">Spoken Lines (Clean Take)</div>
+          <p class="spoken-text">Pakistan is ki aik achhi misaal hai, kyunki hamare haan different provinces aur itne cities hain. Pakistan ki misaal hum aik guldaste ki si de sakte hain — aik aisi jagah jahan bohat saare cultures mil kar aik combined culture banate hain — aur isay sociology ki zubaan mein Melting Pot kehte hain. Lekin ye baat kitni accurate hai? Aakhir kaar har subculture — wo Punjabi ho, Pathan ho, Pashto ho, Balochi ho, Saraiki ho, ya Urdu-speaking — unique hain, aur zaroori nahi ke wo ghul mil kar aik cohesive sa hi culture banayein.</p>
+          <p class="dropped-note">✂ <strong>Trimmed:</strong> Dropped #088 (&#x27;Lekin ye baat&#x27; false start before Melting Pot definition).</p>
+        </div>
+
+        <div class="cues-grid">
+          <div class="cue-item">
+            <span class="cue-label">Punch-In Zoom</span>
+            <span class="cue-val">Tier 1 (1.00x) -&gt; Tier 2 (1.18x on &#x27;Melting Pot?&#x27;)</span>
+          </div>
+          <div class="cue-item">
+            <span class="cue-label">Transition Out</span>
+            <span class="cue-val"><span class="badge badge-slate">Cut</span></span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Motion Graphic / Concept Card (Crash Course Style)</span>
+            <span class="cue-val graphic-cue">Concept Card: &#x27;THE MELTING POT&#x27; + Regional Tag Cloud: &#x27;PUNJABI · PASHTO · BALOCHI · SARAIKI · URDU&#x27;</span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Audio &amp; SFX (-14.0 LUFS Dialogue)</span>
+            <span class="cue-val">Card Pop (-18 dBFS)</span>
+          </div>
+        </div>
+
+        <details class="cuts-details">
+          <summary>Exact Source Cut Intervals (14 segments · 498.67s -&gt; 583.37s)</summary>
+          <div class="cuts-list"><span class="cut-pill">498.67–500.58s</span> <span class="cut-pill">514.37–515.36s</span> <span class="cut-pill">515.60–517.99s</span> <span class="cut-pill">523.53–526.66s</span> <span class="cut-pill">533.00–535.65s</span> <span class="cut-pill">535.85–537.75s</span> <span class="cut-pill">547.22–550.28s</span> <span class="cut-pill">554.27–555.90s</span> <span class="cut-pill">559.45–564.90s</span> <span class="cut-pill">565.93–566.97s</span> <span class="cut-pill">568.07–569.43s</span> <span class="cut-pill">577.44–578.40s</span> <span class="cut-pill">579.24–580.97s</span> <span class="cut-pill">581.54–583.37s</span></div>
+        </details>
+
+        <div class="review-bar">
+          <div class="btn-group">
+            <button type="button" class="btn btn-approve" onclick="setStatus('B09', 'approved')">✓ Approve</button>
+            <button type="button" class="btn btn-reject" onclick="setStatus('B09', 'rejected')">✕ Reject</button>
+            <button type="button" class="btn btn-reset" onclick="setStatus('B09', 'pending')">↺ Reset</button>
+          </div>
+          <div class="notes-wrap">
+            <textarea class="notes-input" placeholder="Add revision notes for B09 (e.g., tweak card wording, keep/cut a line, change zoom)..." oninput="setNote('B09', this.value)"></textarea>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="beat-card" data-beat="B10" data-status="pending">
+      <div class="beat-media">
+        <img src="thumbs/B10.jpg" alt="B10 preview frame" loading="lazy" />
+        <div class="media-overlay-top">
+          <span class="beat-id">B10</span>
+          <span class="tc-pill">04:26.92 → 05:00.39 (33.48s)</span>
+        </div>
+        <div class="media-overlay-bottom">
+          <span class="clip-pill">IMG_6800.MOV · 13 cuts</span>
+        </div>
+      </div>
+
+      <div class="beat-body">
+        <div class="beat-header">
+          <div>
+            <div class="section-label">05 · Pakistan &amp; Melting Pot</div>
+            <h2 class="beat-title">Privileged Culture &amp; Minority Perspectives</h2>
+          </div>
+          <div class="status-badge" data-status-label>PENDING</div>
+        </div>
+
+        <div class="spoken-box">
+          <div class="box-label">Spoken Lines (Clean Take)</div>
+          <p class="spoken-text">Aur is se bhi zyada ahem ye baat hai ke Pakistani society mein kuch cultures ko doosre cultures ki nisbat zyada ahmiyat di jati hai. Misaal ke taur par sab ko Eid ki chhutiyan milti hain kyunki ye aik Islami mulk hai — kyunki Islami culture ko Pakistani society mein aik privileged role haasil hai. Ye baat humein toh bohat achhi lagti hai lekin un logon ko shayad itni achhi na lage jo kisi minority ya different religious group se belong karte hain. Toh yaqeenan ye aik melting pot nahi ho sakta jismein aik flavor melt ho ke baqi tamaam flavors ko cover kar le.</p>
+          <p class="dropped-note">✂ <strong>Trimmed:</strong> Dropped #097 false start, #099/101/102/107 silence breaths.</p>
+        </div>
+
+        <div class="cues-grid">
+          <div class="cue-item">
+            <span class="cue-label">Punch-In Zoom</span>
+            <span class="cue-val">Tier 2 (1.18x) -&gt; Tier 3 (1.32x on &#x27;Privileged Role&#x27;)</span>
+          </div>
+          <div class="cue-item">
+            <span class="cue-label">Transition Out</span>
+            <span class="cue-val"><span class="badge badge-coral">Diagonal Stripe Wipe (0.45s)</span></span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Motion Graphic / Concept Card (Crash Course Style)</span>
+            <span class="cue-val graphic-cue">Highlight Callout: &#x27;PRIVILEGED CULTURAL ROLE&#x27; + Amber Emphasis Quote: &#x27;One flavor covering all others ≠ Melting Pot&#x27;</span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Audio &amp; SFX (-14.0 LUFS Dialogue)</span>
+            <span class="cue-val">Whoosh (-16 dBFS)</span>
+          </div>
+        </div>
+
+        <details class="cuts-details">
+          <summary>Exact Source Cut Intervals (13 segments · 606.41s -&gt; 681.61s)</summary>
+          <div class="cuts-list"><span class="cut-pill">606.41–611.43s</span> <span class="cut-pill">617.31–623.08s</span> <span class="cut-pill">629.25–632.53s</span> <span class="cut-pill">633.00–633.89s</span> <span class="cut-pill">634.14–635.47s</span> <span class="cut-pill">650.99–652.88s</span> <span class="cut-pill">653.19–655.66s</span> <span class="cut-pill">656.23–658.65s</span> <span class="cut-pill">659.48–662.87s</span> <span class="cut-pill">673.71–674.17s</span> <span class="cut-pill">674.48–677.05s</span> <span class="cut-pill">677.41–678.66s</span> <span class="cut-pill">678.88–681.61s</span></div>
+        </details>
+
+        <div class="review-bar">
+          <div class="btn-group">
+            <button type="button" class="btn btn-approve" onclick="setStatus('B10', 'approved')">✓ Approve</button>
+            <button type="button" class="btn btn-reject" onclick="setStatus('B10', 'rejected')">✕ Reject</button>
+            <button type="button" class="btn btn-reset" onclick="setStatus('B10', 'pending')">↺ Reset</button>
+          </div>
+          <div class="notes-wrap">
+            <textarea class="notes-input" placeholder="Add revision notes for B10 (e.g., tweak card wording, keep/cut a line, change zoom)..." oninput="setNote('B10', this.value)"></textarea>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="beat-card" data-beat="B11" data-status="pending">
+      <div class="beat-media">
+        <img src="thumbs/B11.jpg" alt="B11 preview frame" loading="lazy" />
+        <div class="media-overlay-top">
+          <span class="beat-id">B11</span>
+          <span class="tc-pill">05:00.84 → 05:27.30 (26.46s)</span>
+        </div>
+        <div class="media-overlay-bottom">
+          <span class="clip-pill">IMG_6800.MOV · 11 cuts</span>
+        </div>
+      </div>
+
+      <div class="beat-body">
+        <div class="beat-header">
+          <div>
+            <div class="section-label">06 · Ethnocentrism &amp; Relativism</div>
+            <h2 class="beat-title">Judging Cultures: Ethnocentrism</h2>
+          </div>
+          <div class="status-badge" data-status-label>PENDING</div>
+        </div>
+
+        <div class="spoken-box">
+          <div class="box-label">Spoken Lines (Clean Take)</div>
+          <p class="spoken-text">Aur ye humein le aata hai aik doosre topic ki taraf: ke aakhir hum doosre cultures ko kaise judge kar sakte hain? Insaan judgmental hote hain — bas hum hain! Aur hum tab zyada judgmental ho jate hain jab hum kisi ko aise tareeqe par act karte hue dekhte hain jo hamare nazdeek theek nahi. Ethnocentrism is the practice of judging another culture by the standards of one&#x27;s own — matlab aik culture ko doosre culture ke mayaar par parakhna.</p>
+          <p class="dropped-note">✂ <strong>Trimmed:</strong> Dropped #119-120 mumbling, #123 stumble, #126-128 &amp; #133 duplicate retakes.</p>
+        </div>
+
+        <div class="cues-grid">
+          <div class="cue-item">
+            <span class="cue-label">Punch-In Zoom</span>
+            <span class="cue-val">Tier 1 (1.00x) -&gt; Tier 3 (1.32x on &#x27;Bas hum hain!&#x27;) -&gt; Tier 2 (1.18x)</span>
+          </div>
+          <div class="cue-item">
+            <span class="cue-label">Transition Out</span>
+            <span class="cue-val"><span class="badge badge-slate">Cut</span></span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Motion Graphic / Concept Card (Crash Course Style)</span>
+            <span class="cue-val graphic-cue">Key Term Definition Card (HyperFrames): &#x27;ETHNOCENTRISM&#x27; — Judging another culture by your own culture&#x27;s standards</span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Audio &amp; SFX (-14.0 LUFS Dialogue)</span>
+            <span class="cue-val">Concept Card Pop (-18 dBFS)</span>
+          </div>
+        </div>
+
+        <details class="cuts-details">
+          <summary>Exact Source Cut Intervals (11 segments · 688.56s -&gt; 782.86s)</summary>
+          <div class="cuts-list"><span class="cut-pill">688.56–691.49s</span> <span class="cut-pill">692.98–696.12s</span> <span class="cut-pill">724.32–725.92s</span> <span class="cut-pill">726.48–727.32s</span> <span class="cut-pill">739.40–743.90s</span> <span class="cut-pill">744.92–747.60s</span> <span class="cut-pill">753.02–754.11s</span> <span class="cut-pill">754.48–755.23s</span> <span class="cut-pill">763.64–768.07s</span> <span class="cut-pill">769.15–770.83s</span> <span class="cut-pill">780.02–782.86s</span></div>
+        </details>
+
+        <div class="review-bar">
+          <div class="btn-group">
+            <button type="button" class="btn btn-approve" onclick="setStatus('B11', 'approved')">✓ Approve</button>
+            <button type="button" class="btn btn-reject" onclick="setStatus('B11', 'rejected')">✕ Reject</button>
+            <button type="button" class="btn btn-reset" onclick="setStatus('B11', 'pending')">↺ Reset</button>
+          </div>
+          <div class="notes-wrap">
+            <textarea class="notes-input" placeholder="Add revision notes for B11 (e.g., tweak card wording, keep/cut a line, change zoom)..." oninput="setNote('B11', this.value)"></textarea>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="beat-card" data-beat="B12" data-status="pending">
+      <div class="beat-media">
+        <img src="thumbs/B12.jpg" alt="B12 preview frame" loading="lazy" />
+        <div class="media-overlay-top">
+          <span class="beat-id">B12</span>
+          <span class="tc-pill">05:27.30 → 06:04.57 (37.27s)</span>
+        </div>
+        <div class="media-overlay-bottom">
+          <span class="clip-pill">IMG_6800.MOV · 18 cuts</span>
+        </div>
+      </div>
+
+      <div class="beat-body">
+        <div class="beat-header">
+          <div>
+            <div class="section-label">06 · Ethnocentrism &amp; Relativism</div>
+            <h2 class="beat-title">Eurocentrism &amp; Afrocentrism</h2>
+          </div>
+          <div class="status-badge" data-status-label>PENDING</div>
+        </div>
+
+        <div class="spoken-box">
+          <div class="box-label">Spoken Lines (Clean Take)</div>
+          <p class="spoken-text">Haal hi mein aik research se pata chala hai ke Eurocentrism — yaani Europe ke culture ko zyada tarjeeh dene ki wajah se — history record karte hue doosre cultures ke logon ke lifestyle aur patterns ki study mutasir hui hai. Toh kya ho ke hum tamaam cultures ko aik mein pighlane ke bajaye har individual flavor ki importance ko samjhein? Is ka aik tareeqa ye hai ke research ko un cultures par focus kiya jaye jinhein tareekhi taur par kam ahmiyat mili hai — jaisa ke Afrocentrism, aik school of thought jo historical aur sociological studies ko African contributions par centered karta hai. Aik aur tareeqa bhi hai ke aap apna focus badhayein aur sab ko barabari par parkhein...</p>
+          <p class="dropped-note">✂ <strong>Trimmed:</strong> Dropped #143 stray vocal, #152 duplicate &#x27;aik aur tareeqa&#x27;, #155-158 BTS banter (&#x27;thoda ghatiya bolna padega&#x27;, &#x27;Clap cut hua&#x27;).</p>
+        </div>
+
+        <div class="cues-grid">
+          <div class="cue-item">
+            <span class="cue-label">Punch-In Zoom</span>
+            <span class="cue-val">Tier 2 (1.18x) -&gt; Tier 1 (1.00x on &#x27;Har individual flavor&#x27;)</span>
+          </div>
+          <div class="cue-item">
+            <span class="cue-label">Transition Out</span>
+            <span class="cue-val"><span class="badge badge-slate">Cut (seamless bridge to IMG_6801)</span></span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Motion Graphic / Concept Card (Crash Course Style)</span>
+            <span class="cue-val graphic-cue">Concept Badges: &#x27;EUROCENTRISM&#x27; (Coral) vs &#x27;AFROCENTRISM&#x27; (Lime Mint) + Lower Third: &#x27;CENTERING UNDERREPRESENTED HISTORIES&#x27;</span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Audio &amp; SFX (-14.0 LUFS Dialogue)</span>
+            <span class="cue-val">Soft Pop (-18 dBFS)</span>
+          </div>
+        </div>
+
+        <details class="cuts-details">
+          <summary>Exact Source Cut Intervals (18 segments · 807.09s -&gt; 919.07s)</summary>
+          <div class="cuts-list"><span class="cut-pill">807.09–810.09s</span> <span class="cut-pill">810.35–813.31s</span> <span class="cut-pill">813.54–815.13s</span> <span class="cut-pill">816.37–820.01s</span> <span class="cut-pill">820.94–822.52s</span> <span class="cut-pill">837.81–838.54s</span> <span class="cut-pill">839.64–842.61s</span> <span class="cut-pill">843.90–845.45s</span> <span class="cut-pill">850.42–851.13s</span> <span class="cut-pill">874.77–878.42s</span> <span class="cut-pill">879.70–882.49s</span> <span class="cut-pill">882.76–884.26s</span> <span class="cut-pill">891.40–894.86s</span> <span class="cut-pill">899.11–899.87s</span> <span class="cut-pill">900.50–902.71s</span> <span class="cut-pill">903.78–904.82s</span> <span class="cut-pill">915.60–917.07s</span> <span class="cut-pill">917.42–919.07s</span></div>
+        </details>
+
+        <div class="review-bar">
+          <div class="btn-group">
+            <button type="button" class="btn btn-approve" onclick="setStatus('B12', 'approved')">✓ Approve</button>
+            <button type="button" class="btn btn-reject" onclick="setStatus('B12', 'rejected')">✕ Reject</button>
+            <button type="button" class="btn btn-reset" onclick="setStatus('B12', 'pending')">↺ Reset</button>
+          </div>
+          <div class="notes-wrap">
+            <textarea class="notes-input" placeholder="Add revision notes for B12 (e.g., tweak card wording, keep/cut a line, change zoom)..." oninput="setNote('B12', this.value)"></textarea>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="beat-card" data-beat="B13" data-status="pending">
+      <div class="beat-media">
+        <img src="thumbs/B13.jpg" alt="B13 preview frame" loading="lazy" />
+        <div class="media-overlay-top">
+          <span class="beat-id">B13</span>
+          <span class="tc-pill">06:04.57 → 06:39.35 (34.78s)</span>
+        </div>
+        <div class="media-overlay-bottom">
+          <span class="clip-pill">IMG_6801.MOV · 15 cuts</span>
+        </div>
+      </div>
+
+      <div class="beat-body">
+        <div class="beat-header">
+          <div>
+            <div class="section-label">06 · Ethnocentrism &amp; Relativism</div>
+            <h2 class="beat-title">Multiculturalism &amp; Cultural Relativism</h2>
+          </div>
+          <div class="status-badge" data-status-label>PENDING</div>
+        </div>
+
+        <div class="spoken-box">
+          <div class="box-label">Spoken Lines (Clean Take)</div>
+          <p class="spoken-text">...Aik aur tareeqa ye bhi hai ke doosron ke culture ko aap apne culture ke lens ke bajaye unhi ke cultural standard par judge karein — aur isay kehte hain Multiculturalism ya Cultural Relativism. Multiculturalism is a perspective recognizing cultural diversity in a society and promoting equal standing for all cultural traditions. Matlab society ko aik jaisa culture samajhne ke bajaye ye nazariya cultural diversity ko manta hai. Toh is view se Pakistan aik melting pot nahi balkay aik multicultural society hai.</p>
+          <p class="dropped-note">✂ <strong>Trimmed:</strong> Dropped #000 false start, #006-008 &amp; #010 stumbles, #019-021 first take (kept stronger #022-024 &#x27;melting pot nahi&#x27; take), #025-029 (&#x27;Mehdi darwaza band kar do&#x27;).</p>
+        </div>
+
+        <div class="cues-grid">
+          <div class="cue-item">
+            <span class="cue-label">Punch-In Zoom</span>
+            <span class="cue-val">Tier 2 (1.18x) -&gt; Tier 3 (1.32x on &#x27;Multicultural Society&#x27;)</span>
+          </div>
+          <div class="cue-item">
+            <span class="cue-label">Transition Out</span>
+            <span class="cue-val"><span class="badge badge-coral">Diagonal Stripe Wipe (0.45s)</span></span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Motion Graphic / Concept Card (Crash Course Style)</span>
+            <span class="cue-val graphic-cue">Hero Concept Card (HyperFrames): &#x27;MULTICULTURALISM / CULTURAL RELATIVISM&#x27; + Callout: &#x27;PAKISTAN = MULTICULTURAL SOCIETY&#x27;</span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Audio &amp; SFX (-14.0 LUFS Dialogue)</span>
+            <span class="cue-val">Whoosh (-16 dBFS) + Card Pop (-18 dBFS)</span>
+          </div>
+        </div>
+
+        <details class="cuts-details">
+          <summary>Exact Source Cut Intervals (15 segments · 4.14s -&gt; 110.19s)</summary>
+          <div class="cuts-list"><span class="cut-pill">4.14–8.07s</span> <span class="cut-pill">9.45–11.50s</span> <span class="cut-pill">11.75–12.86s</span> <span class="cut-pill">13.24–14.65s</span> <span class="cut-pill">15.53–17.12s</span> <span class="cut-pill">30.38–32.43s</span> <span class="cut-pill">37.87–40.39s</span> <span class="cut-pill">41.23–44.01s</span> <span class="cut-pill">47.39–49.33s</span> <span class="cut-pill">50.68–55.03s</span> <span class="cut-pill">71.52–74.72s</span> <span class="cut-pill">84.16–85.03s</span> <span class="cut-pill">85.33–87.12s</span> <span class="cut-pill">104.37–105.44s</span> <span class="cut-pill">106.05–110.19s</span></div>
+        </details>
+
+        <div class="review-bar">
+          <div class="btn-group">
+            <button type="button" class="btn btn-approve" onclick="setStatus('B13', 'approved')">✓ Approve</button>
+            <button type="button" class="btn btn-reject" onclick="setStatus('B13', 'rejected')">✕ Reject</button>
+            <button type="button" class="btn btn-reset" onclick="setStatus('B13', 'pending')">↺ Reset</button>
+          </div>
+          <div class="notes-wrap">
+            <textarea class="notes-input" placeholder="Add revision notes for B13 (e.g., tweak card wording, keep/cut a line, change zoom)..." oninput="setNote('B13', this.value)"></textarea>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="beat-card" data-beat="B14" data-status="pending">
+      <div class="beat-media">
+        <img src="thumbs/B14.jpg" alt="B14 preview frame" loading="lazy" />
+        <div class="media-overlay-top">
+          <span class="beat-id">B14</span>
+          <span class="tc-pill">06:39.80 → 07:26.00 (46.20s)</span>
+        </div>
+        <div class="media-overlay-bottom">
+          <span class="clip-pill">IMG_6801.MOV · 16 cuts</span>
+        </div>
+      </div>
+
+      <div class="beat-body">
+        <div class="beat-header">
+          <div>
+            <div class="section-label">07 · Sociological Theories</div>
+            <h2 class="beat-title">Structural Functionalism vs Conflict Theory</h2>
+          </div>
+          <div class="status-badge" data-status-label>PENDING</div>
+        </div>
+
+        <div class="spoken-box">
+          <div class="box-label">Spoken Lines (Clean Take)</div>
+          <p class="spoken-text">Phir bhi culture aur subcultures aapas mein kaise fit hote hain — agar hote bhi hain? Ye depend karta hai is baat par ke aap aik sociologist ke taur par kis school of thought se belong karte hain. Structural Functionalism perspective kehta hai ke cultures is liye bante hain taake society mein aik cohesiveness aur order ko create kar sakein — toh is nazariye ke tehat cultures ka milna julna aik bohat achhi cheez hai. Jabke Conflict Theorists society ke different cultures ke is interaction ko aik mukhtalif tareeqe se dekhte hain: jaise aik culture ko doosre culture pe tarjeeh dena kaise un logon ko disenfranchise kar sakta hai jo mainstream culture se hat kar hain. Individual cultures ki hosla afzai karna baghair phoot daale yaqeenan aik mushkil kaam hai — Pakistan mein ye kam az kam aik constant struggle hai. Sochein zubaan, soobay, firqon par hone wali behas.</p>
+          <p class="dropped-note">✂ <strong>Trimmed:</strong> Dropped #036-037 duplicate take, #039-040 false starts (&#x27;Conflict theory...&#x27;), #045 false start, #050-052 repeat/breath.</p>
+        </div>
+
+        <div class="cues-grid">
+          <div class="cue-item">
+            <span class="cue-label">Punch-In Zoom</span>
+            <span class="cue-val">Tier 1 (1.00x) -&gt; Tier 2 (1.18x Functionalism) -&gt; Tier 3 (1.32x Conflict Theory)</span>
+          </div>
+          <div class="cue-item">
+            <span class="cue-label">Transition Out</span>
+            <span class="cue-val"><span class="badge badge-coral">Diagonal Stripe Wipe (0.45s)</span></span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Motion Graphic / Concept Card (Crash Course Style)</span>
+            <span class="cue-val graphic-cue">Dual Theory Card (HyperFrames): &#x27;STRUCTURAL FUNCTIONALISM&#x27; (Cohesiveness &amp; Order · Cyan) vs &#x27;CONFLICT THEORY&#x27; (Power &amp; Disenfranchisement · Coral)</span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Audio &amp; SFX (-14.0 LUFS Dialogue)</span>
+            <span class="cue-val">Whoosh (-16 dBFS)</span>
+          </div>
+        </div>
+
+        <details class="cuts-details">
+          <summary>Exact Source Cut Intervals (16 segments · 134.36s -&gt; 315.45s)</summary>
+          <div class="cuts-list"><span class="cut-pill">134.36–137.38s</span> <span class="cut-pill">146.52–147.67s</span> <span class="cut-pill">154.86–159.90s</span> <span class="cut-pill">162.74–163.86s</span> <span class="cut-pill">172.98–178.66s</span> <span class="cut-pill">181.74–183.54s</span> <span class="cut-pill">196.63–200.23s</span> <span class="cut-pill">211.35–215.99s</span> <span class="cut-pill">216.38–218.18s</span> <span class="cut-pill">232.67–235.39s</span> <span class="cut-pill">235.76–238.07s</span> <span class="cut-pill">257.03–261.81s</span> <span class="cut-pill">286.07–288.46s</span> <span class="cut-pill">289.20–291.87s</span> <span class="cut-pill">310.61–312.52s</span> <span class="cut-pill">313.86–315.45s</span></div>
+        </details>
+
+        <div class="review-bar">
+          <div class="btn-group">
+            <button type="button" class="btn btn-approve" onclick="setStatus('B14', 'approved')">✓ Approve</button>
+            <button type="button" class="btn btn-reject" onclick="setStatus('B14', 'rejected')">✕ Reject</button>
+            <button type="button" class="btn btn-reset" onclick="setStatus('B14', 'pending')">↺ Reset</button>
+          </div>
+          <div class="notes-wrap">
+            <textarea class="notes-input" placeholder="Add revision notes for B14 (e.g., tweak card wording, keep/cut a line, change zoom)..." oninput="setNote('B14', this.value)"></textarea>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="beat-card" data-beat="B15" data-status="pending">
+      <div class="beat-media">
+        <img src="thumbs/B15.jpg" alt="B15 preview frame" loading="lazy" />
+        <div class="media-overlay-top">
+          <span class="beat-id">B15</span>
+          <span class="tc-pill">07:26.45 → 08:06.66 (40.21s)</span>
+        </div>
+        <div class="media-overlay-bottom">
+          <span class="clip-pill">IMG_6801.MOV · 13 cuts</span>
+        </div>
+      </div>
+
+      <div class="beat-body">
+        <div class="beat-header">
+          <div>
+            <div class="section-label">08 · Countercultures</div>
+            <h2 class="beat-title">Countercultures &amp; Aurat March</h2>
+          </div>
+          <div class="status-badge" data-status-label>PENDING</div>
+        </div>
+
+        <div class="spoken-box">
+          <div class="box-label">Spoken Lines (Clean Take)</div>
+          <p class="spoken-text">Lekin kabhi kabhi subgroups sirf mainstream culture se alag hi nahi hote, balkay wo kar rahe hote hain is ki active mukhalifat — jinhein kehte hain Countercultures. Countercultures push back on the mainstream culture as an attempt to change how a society functions. Aayein chalte hain Pakistan ki history ke aik ahem counterculture — Aurat March ki taraf. Haal hi ke kuch saalon mein Pakistan mein is counterculture ki aik nayi lehar aayi hai. &#x27;Mera Jism Meri Marzi&#x27;, &#x27;Apna Khana Khud Garam Karo&#x27; jaise slogans society ke mainstream culture ko challenge kar rahe hain. Toh yahi countercultures aksar society mein social change laane mein bhi aik catalyst ka role play karte hain.</p>
+          <p class="dropped-note">✂ <strong>Trimmed:</strong> Dropped #055 &amp; #060 false starts, #057/#067-069 breaths, #072 stutter, #074-079 (&#x27;aur kitni patriarchy&#x27; false starts).</p>
+        </div>
+
+        <div class="cues-grid">
+          <div class="cue-item">
+            <span class="cue-label">Punch-In Zoom</span>
+            <span class="cue-val">Tier 2 (1.18x) -&gt; Tier 3 (1.32x on &#x27;Countercultures&#x27;) -&gt; Tier 1 (1.00x)</span>
+          </div>
+          <div class="cue-item">
+            <span class="cue-label">Transition Out</span>
+            <span class="cue-val"><span class="badge badge-coral">Diagonal Stripe Wipe (0.45s)</span></span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Motion Graphic / Concept Card (Crash Course Style)</span>
+            <span class="cue-val graphic-cue">Concept Card: &#x27;COUNTERCULTURES&#x27; (Coral Accent) + Case Study Pill: &#x27;AURAT MARCH&#x27; + Quote Cards: &#x27;CATALYST FOR SOCIAL CHANGE&#x27;</span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Audio &amp; SFX (-14.0 LUFS Dialogue)</span>
+            <span class="cue-val">Whoosh (-16 dBFS) + Card Pop (-18 dBFS)</span>
+          </div>
+        </div>
+
+        <details class="cuts-details">
+          <summary>Exact Source Cut Intervals (13 segments · 329.72s -&gt; 455.38s)</summary>
+          <div class="cuts-list"><span class="cut-pill">329.72–333.36s</span> <span class="cut-pill">337.83–340.44s</span> <span class="cut-pill">340.87–344.43s</span> <span class="cut-pill">347.81–353.15s</span> <span class="cut-pill">361.08–362.10s</span> <span class="cut-pill">366.05–368.61s</span> <span class="cut-pill">375.85–377.19s</span> <span class="cut-pill">385.54–389.27s</span> <span class="cut-pill">390.05–392.40s</span> <span class="cut-pill">402.35–405.70s</span> <span class="cut-pill">406.25–407.50s</span> <span class="cut-pill">409.01–411.81s</span> <span class="cut-pill">448.71–455.38s</span></div>
+        </details>
+
+        <div class="review-bar">
+          <div class="btn-group">
+            <button type="button" class="btn btn-approve" onclick="setStatus('B15', 'approved')">✓ Approve</button>
+            <button type="button" class="btn btn-reject" onclick="setStatus('B15', 'rejected')">✕ Reject</button>
+            <button type="button" class="btn btn-reset" onclick="setStatus('B15', 'pending')">↺ Reset</button>
+          </div>
+          <div class="notes-wrap">
+            <textarea class="notes-input" placeholder="Add revision notes for B15 (e.g., tweak card wording, keep/cut a line, change zoom)..." oninput="setNote('B15', this.value)"></textarea>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="beat-card" data-beat="B16" data-status="pending">
+      <div class="beat-media">
+        <img src="thumbs/B16.jpg" alt="B16 preview frame" loading="lazy" />
+        <div class="media-overlay-top">
+          <span class="beat-id">B16</span>
+          <span class="tc-pill">08:07.11 → 08:45.69 (38.59s)</span>
+        </div>
+        <div class="media-overlay-bottom">
+          <span class="clip-pill">IMG_6801.MOV · 16 cuts</span>
+        </div>
+      </div>
+
+      <div class="beat-body">
+        <div class="beat-header">
+          <div>
+            <div class="section-label">09 · Cultural Lag &amp; Change</div>
+            <h2 class="beat-title">Cultural Lag: Summer Vacations Example</h2>
+          </div>
+          <div class="status-badge" data-status-label>PENDING</div>
+        </div>
+
+        <div class="spoken-box">
+          <div class="box-label">Spoken Lines (Clean Take)</div>
+          <p class="spoken-text">Lekin culture waise bhi har waqt badalte rehte hain, khwah mainstream aur countercultures ka dabao ho ya na ho, aur culture ke mukhtalif hissay mukhtalif raftaar par badalte hain. Kabhi kabhi hamare haan hota hai Cultural Lag, jismein culture ke kuch hissay doosre hisson ki nisbat zyada tezi se tabdeel ho jate hain — education ke department ki misaal lein: Pakistan mein humein garmiyon ki chhutiyan milti hain. Ye us daur ki nishani hai jab hamara mulk aik poori tarah zarai mulk tha aur garmiyon mein kheton mein labour ki zaroorat hoti thi, jis ki wajah se ye chhutiyan design ki gayin. Aaj shehron mein rehne wale bachon ki wo zarai wajah nahi hai, balkay is ke ilawa aur koi wajah nahi hai ke hum hamesha se aisa karte aaye hain.</p>
+          <p class="dropped-note">✂ <strong>Trimmed:</strong> Dropped #085-094 (&#x27;Aap ne light change toh nahi ki thi?&#x27; interruption), #100-102 (&#x27;Band karo! Maine kaha band karo!&#x27; interruption), #107 (&#x27;Aaj&#x27; false start).</p>
+        </div>
+
+        <div class="cues-grid">
+          <div class="cue-item">
+            <span class="cue-label">Punch-In Zoom</span>
+            <span class="cue-val">Tier 2 (1.18x) -&gt; Tier 3 (1.32x on &#x27;Agrarian era -&gt; Urban kids&#x27;)</span>
+          </div>
+          <div class="cue-item">
+            <span class="cue-label">Transition Out</span>
+            <span class="cue-val"><span class="badge badge-coral">Diagonal Stripe Wipe (0.45s)</span></span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Motion Graphic / Concept Card (Crash Course Style)</span>
+            <span class="cue-val graphic-cue">Concept Card: &#x27;CULTURAL LAG&#x27; + Timeline Badge: &#x27;AGRARIAN ERA HARVEST -&gt; MODERN SUMMER BREAK&#x27;</span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Audio &amp; SFX (-14.0 LUFS Dialogue)</span>
+            <span class="cue-val">Whoosh (-16 dBFS)</span>
+          </div>
+        </div>
+
+        <details class="cuts-details">
+          <summary>Exact Source Cut Intervals (16 segments · 468.25s -&gt; 617.07s)</summary>
+          <div class="cuts-list"><span class="cut-pill">468.25–470.72s</span> <span class="cut-pill">471.08–474.83s</span> <span class="cut-pill">479.64–482.72s</span> <span class="cut-pill">534.33–536.65s</span> <span class="cut-pill">536.86–538.52s</span> <span class="cut-pill">538.83–542.21s</span> <span class="cut-pill">556.75–558.69s</span> <span class="cut-pill">561.05–563.57s</span> <span class="cut-pill">577.94–581.82s</span> <span class="cut-pill">582.82–583.76s</span> <span class="cut-pill">585.37–587.29s</span> <span class="cut-pill">587.63–590.71s</span> <span class="cut-pill">607.53–609.27s</span> <span class="cut-pill">609.65–611.07s</span> <span class="cut-pill">612.40–616.25s</span> <span class="cut-pill">616.44–617.07s</span></div>
+        </details>
+
+        <div class="review-bar">
+          <div class="btn-group">
+            <button type="button" class="btn btn-approve" onclick="setStatus('B16', 'approved')">✓ Approve</button>
+            <button type="button" class="btn btn-reject" onclick="setStatus('B16', 'rejected')">✕ Reject</button>
+            <button type="button" class="btn btn-reset" onclick="setStatus('B16', 'pending')">↺ Reset</button>
+          </div>
+          <div class="notes-wrap">
+            <textarea class="notes-input" placeholder="Add revision notes for B16 (e.g., tweak card wording, keep/cut a line, change zoom)..." oninput="setNote('B16', this.value)"></textarea>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="beat-card" data-beat="B17" data-status="pending">
+      <div class="beat-media">
+        <img src="thumbs/B17.jpg" alt="B17 preview frame" loading="lazy" />
+        <div class="media-overlay-top">
+          <span class="beat-id">B17</span>
+          <span class="tc-pill">08:46.14 → 09:21.48 (35.34s)</span>
+        </div>
+        <div class="media-overlay-bottom">
+          <span class="clip-pill">IMG_6801.MOV · 13 cuts</span>
+        </div>
+      </div>
+
+      <div class="beat-body">
+        <div class="beat-header">
+          <div>
+            <div class="section-label">09 · Cultural Lag &amp; Change</div>
+            <h2 class="beat-title">Driver 1 &amp; 2: Inventions &amp; Discoveries</h2>
+          </div>
+          <div class="status-badge" data-status-label>PENDING</div>
+        </div>
+
+        <div class="spoken-box">
+          <div class="box-label">Spoken Lines (Clean Take)</div>
+          <p class="spoken-text">Toh cultural change hota kaise hai? Nayi ijaadaat jo saqafat ko badal deti hain! Jaisa ke mobile phone aur social media ke aane se pehle emojis jaisi koi cheez exist hi nahi karti thi — ab ye hamari communication ka aik major ingredient hai. Aur inventions ka sirf material hona hi zaroori nahi — ideas jaisa ke democracy, banking system bhi invent kiye ja sakte hain aur culture ko badal sakte hain. Log nayi cheezein discover bhi karte hain — jaisa ke jab duniya mein tamatar ya tomatoes discover hue toh unhon ne duniya ke khane ke culture ko poori tarah se badal diya. Sochein tamatar ke baghair chicken karahi!</p>
+          <p class="dropped-note">✂ <strong>Trimmed:</strong> Dropped #112-114 (&#x27;cultural change hota&#x27; false starts), #116 (&#x27;Nayi ijaadaat&#x27; false start), #123 breath, #128 (&#x27;Log&#x27; false start).</p>
+        </div>
+
+        <div class="cues-grid">
+          <div class="cue-item">
+            <span class="cue-label">Punch-In Zoom</span>
+            <span class="cue-val">Tier 2 (1.18x) -&gt; Tier 3 (1.32x on &#x27;Chicken Karahi!&#x27;)</span>
+          </div>
+          <div class="cue-item">
+            <span class="cue-label">Transition Out</span>
+            <span class="cue-val"><span class="badge badge-slate">Cut</span></span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Motion Graphic / Concept Card (Crash Course Style)</span>
+            <span class="cue-val graphic-cue">Numbered Drivers Card: &#x27;01 · INVENTIONS&#x27; (Emojis · Democracy · Banking) + &#x27;02 · DISCOVERIES&#x27; (Tomatoes -&gt; Chicken Karahi)</span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Audio &amp; SFX (-14.0 LUFS Dialogue)</span>
+            <span class="cue-val">Pop (-18 dBFS) on each numbered badge</span>
+          </div>
+        </div>
+
+        <details class="cuts-details">
+          <summary>Exact Source Cut Intervals (13 segments · 640.82s -&gt; 756.27s)</summary>
+          <div class="cuts-list"><span class="cut-pill">640.82–644.16s</span> <span class="cut-pill">653.23–654.24s</span> <span class="cut-pill">655.62–657.28s</span> <span class="cut-pill">672.34–677.80s</span> <span class="cut-pill">678.24–678.58s</span> <span class="cut-pill">678.91–681.88s</span> <span class="cut-pill">693.54–694.75s</span> <span class="cut-pill">697.79–699.61s</span> <span class="cut-pill">703.64–707.66s</span> <span class="cut-pill">713.19–715.98s</span> <span class="cut-pill">724.98–726.78s</span> <span class="cut-pill">735.99–742.45s</span> <span class="cut-pill">753.84–756.27s</span></div>
+        </details>
+
+        <div class="review-bar">
+          <div class="btn-group">
+            <button type="button" class="btn btn-approve" onclick="setStatus('B17', 'approved')">✓ Approve</button>
+            <button type="button" class="btn btn-reject" onclick="setStatus('B17', 'rejected')">✕ Reject</button>
+            <button type="button" class="btn btn-reset" onclick="setStatus('B17', 'pending')">↺ Reset</button>
+          </div>
+          <div class="notes-wrap">
+            <textarea class="notes-input" placeholder="Add revision notes for B17 (e.g., tweak card wording, keep/cut a line, change zoom)..." oninput="setNote('B17', this.value)"></textarea>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="beat-card" data-beat="B18" data-status="pending">
+      <div class="beat-media">
+        <img src="thumbs/B18.jpg" alt="B18 preview frame" loading="lazy" />
+        <div class="media-overlay-top">
+          <span class="beat-id">B18</span>
+          <span class="tc-pill">09:21.48 → 09:59.67 (38.19s)</span>
+        </div>
+        <div class="media-overlay-bottom">
+          <span class="clip-pill">IMG_6801.MOV · 19 cuts</span>
+        </div>
+      </div>
+
+      <div class="beat-body">
+        <div class="beat-header">
+          <div>
+            <div class="section-label">09 · Cultural Lag &amp; Change</div>
+            <h2 class="beat-title">Driver 3: Cultural Diffusion (Samosay, Cricket &amp; Chai)</h2>
+          </div>
+          <div class="status-badge" data-status-label>PENDING</div>
+        </div>
+
+        <div class="spoken-box">
+          <div class="box-label">Spoken Lines (Clean Take)</div>
+          <p class="spoken-text">Cultural change ki teesri wajah Cultural Diffusion hai — matlab culture ki sifaat ka aik culture se doosre culture mein phailna. Taqreeban har wo cheez jise hum classic Pakistani culture samajhte hain, darasal kahin aur se udhaar li gayi hai aur transform ki gayi hai: Samosay jo ke Central Asia aur Middle East se aaye, Cricket Angrez chhor ke gaye, Chai China se aayi. Hamare qawaneen aur jamhooriyat ke ideas badi had tak Western philosophers aur British colonial system se mutasir hain, lekin unhein hamare Islami aur muashrati usoolon ke mutabiq dhala gaya hai — chahe hum material culture ki baat kar rahe hon ya symbolic culture ki.</p>
+          <p class="dropped-note">✂ <strong>Trimmed:</strong> Dropped #132, #134-135 false starts, #145 repeat &#x27;chai&#x27;, #153 stray sound.</p>
+        </div>
+
+        <div class="cues-grid">
+          <div class="cue-item">
+            <span class="cue-label">Punch-In Zoom</span>
+            <span class="cue-val">Tier 1 (1.00x) -&gt; Tier 2 (1.18x) -&gt; Tier 3 (1.32x on Samosay/Cricket/Chai rapid fire)</span>
+          </div>
+          <div class="cue-item">
+            <span class="cue-label">Transition Out</span>
+            <span class="cue-val"><span class="badge badge-coral">Diagonal Stripe Wipe (0.45s)</span></span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Motion Graphic / Concept Card (Crash Course Style)</span>
+            <span class="cue-val graphic-cue">Driver Badge: &#x27;03 · CULTURAL DIFFUSION&#x27; + Origin Pop Cards: &#x27;SAMOSA (Central Asia/ME)&#x27;, &#x27;CRICKET (Britain)&#x27;, &#x27;CHAI (China)&#x27;</span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Audio &amp; SFX (-14.0 LUFS Dialogue)</span>
+            <span class="cue-val">Whoosh (-16 dBFS) + 3x Soft Pops (-19 dBFS)</span>
+          </div>
+        </div>
+
+        <details class="cuts-details">
+          <summary>Exact Source Cut Intervals (19 segments · 761.43s -&gt; 886.59s)</summary>
+          <div class="cuts-list"><span class="cut-pill">761.43–764.08s</span> <span class="cut-pill">775.09–775.63s</span> <span class="cut-pill">776.81–777.65s</span> <span class="cut-pill">778.22–781.54s</span> <span class="cut-pill">796.34–799.99s</span> <span class="cut-pill">804.73–806.87s</span> <span class="cut-pill">811.33–812.88s</span> <span class="cut-pill">816.98–817.63s</span> <span class="cut-pill">818.55–820.58s</span> <span class="cut-pill">822.98–826.93s</span> <span class="cut-pill">832.45–833.05s</span> <span class="cut-pill">833.79–834.65s</span> <span class="cut-pill">847.07–851.63s</span> <span class="cut-pill">857.36–859.77s</span> <span class="cut-pill">865.54–866.98s</span> <span class="cut-pill">867.18–869.46s</span> <span class="cut-pill">869.86–870.75s</span> <span class="cut-pill">882.48–884.82s</span> <span class="cut-pill">885.12–886.59s</span></div>
+        </details>
+
+        <div class="review-bar">
+          <div class="btn-group">
+            <button type="button" class="btn btn-approve" onclick="setStatus('B18', 'approved')">✓ Approve</button>
+            <button type="button" class="btn btn-reject" onclick="setStatus('B18', 'rejected')">✕ Reject</button>
+            <button type="button" class="btn btn-reset" onclick="setStatus('B18', 'pending')">↺ Reset</button>
+          </div>
+          <div class="notes-wrap">
+            <textarea class="notes-input" placeholder="Add revision notes for B18 (e.g., tweak card wording, keep/cut a line, change zoom)..." oninput="setNote('B18', this.value)"></textarea>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="beat-card" data-beat="B19" data-status="pending">
+      <div class="beat-media">
+        <img src="thumbs/B19.jpg" alt="B19 preview frame" loading="lazy" />
+        <div class="media-overlay-top">
+          <span class="beat-id">B19</span>
+          <span class="tc-pill">10:00.12 → 10:33.47 (33.36s)</span>
+        </div>
+        <div class="media-overlay-bottom">
+          <span class="clip-pill">IMG_6801.MOV · 13 cuts</span>
+        </div>
+      </div>
+
+      <div class="beat-body">
+        <div class="beat-header">
+          <div>
+            <div class="section-label">10 · Globalization &amp; Synthesis</div>
+            <h2 class="beat-title">Symbolic Interactionism &amp; Globalization</h2>
+          </div>
+          <div class="status-badge" data-status-label>PENDING</div>
+        </div>
+
+        <div class="spoken-box">
+          <div class="box-label">Spoken Lines (Clean Take)</div>
+          <p class="spoken-text">Hum culture ke zyada tar hisson ko poori duniya ke saath share karte hain, jaisa ke Symbolic Interactionists dekhte hain — un ka kehna hai ke poori society us shared reality aur shared culture ki wajah se hai jo hum khud create karte hain. Jaise jaise globalization badhti ja rahi hai, waise waise wo groups bhi badhte ja rahe hain jo aapas mein culture share karte hain — chahe wo burgers hon jo humein America se mile hain ya K-pop ho jo hamare liye Korea se aa raha hai. Technology badhne aur globalization ki wajah se cultures aapas mein overlap ho rahe hain.</p>
+          <p class="dropped-note">✂ <strong>Trimmed:</strong> Dropped #156 (&#x27;Hum&#x27;), #159 duplicate &#x27;Symbolic Interactionists&#x27;.</p>
+        </div>
+
+        <div class="cues-grid">
+          <div class="cue-item">
+            <span class="cue-label">Punch-In Zoom</span>
+            <span class="cue-val">Tier 2 (1.18x) -&gt; Tier 1 (1.00x)</span>
+          </div>
+          <div class="cue-item">
+            <span class="cue-label">Transition Out</span>
+            <span class="cue-val"><span class="badge badge-slate">Cut</span></span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Motion Graphic / Concept Card (Crash Course Style)</span>
+            <span class="cue-val graphic-cue">Concept Card: &#x27;SYMBOLIC INTERACTIONISM&#x27; (Shared Reality) + Globalization Tags: &#x27;BURGERS (US) · K-POP (KOREA)&#x27;</span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Audio &amp; SFX (-14.0 LUFS Dialogue)</span>
+            <span class="cue-val">Card Pop (-18 dBFS)</span>
+          </div>
+        </div>
+
+        <details class="cuts-details">
+          <summary>Exact Source Cut Intervals (13 segments · 913.41s -&gt; 1006.47s)</summary>
+          <div class="cuts-list"><span class="cut-pill">913.41–915.83s</span> <span class="cut-pill">917.98–919.82s</span> <span class="cut-pill">928.51–931.15s</span> <span class="cut-pill">946.41–947.52s</span> <span class="cut-pill">947.76–950.86s</span> <span class="cut-pill">951.79–952.77s</span> <span class="cut-pill">958.42–960.17s</span> <span class="cut-pill">968.44–972.13s</span> <span class="cut-pill">972.51–976.29s</span> <span class="cut-pill">982.79–987.03s</span> <span class="cut-pill">989.52–991.75s</span> <span class="cut-pill">999.39–1002.30s</span> <span class="cut-pill">1003.77–1006.47s</span></div>
+        </details>
+
+        <div class="review-bar">
+          <div class="btn-group">
+            <button type="button" class="btn btn-approve" onclick="setStatus('B19', 'approved')">✓ Approve</button>
+            <button type="button" class="btn btn-reject" onclick="setStatus('B19', 'rejected')">✕ Reject</button>
+            <button type="button" class="btn btn-reset" onclick="setStatus('B19', 'pending')">↺ Reset</button>
+          </div>
+          <div class="notes-wrap">
+            <textarea class="notes-input" placeholder="Add revision notes for B19 (e.g., tweak card wording, keep/cut a line, change zoom)..." oninput="setNote('B19', this.value)"></textarea>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="beat-card" data-beat="B20" data-status="pending">
+      <div class="beat-media">
+        <img src="thumbs/B20.jpg" alt="B20 preview frame" loading="lazy" />
+        <div class="media-overlay-top">
+          <span class="beat-id">B20</span>
+          <span class="tc-pill">10:33.47 → 11:08.75 (35.28s)</span>
+        </div>
+        <div class="media-overlay-bottom">
+          <span class="clip-pill">IMG_6801.MOV · 15 cuts</span>
+        </div>
+      </div>
+
+      <div class="beat-body">
+        <div class="beat-header">
+          <div>
+            <div class="section-label">10 · Globalization &amp; Synthesis</div>
+            <h2 class="beat-title">The Final Verdict: Functionalism vs Conflict</h2>
+          </div>
+          <div class="status-badge" data-status-label>PENDING</div>
+        </div>
+
+        <div class="spoken-box">
+          <div class="box-label">Spoken Lines (Clean Take)</div>
+          <p class="spoken-text">Aur jaise jaise duniya global hoti ja rahi hai, sociology ke do schools of thought — Structural Functionalism aur Conflict Theory — ke uthaye gaye sawalaat aur bhi ahem ho rahe hain. Kya Structural Functionalism theek hai, jo ye kehti hai ke similarities hone ki wajah se society mein cooperation badhta hai? Ya phir Conflict Theory theek hai, jo ye kehti hai ke culture humein taqseem karta hai aur society ke kuch logon ko doosre logon ki nisbat zyada ahmiyat deta hai? Aakhir mein dono hi apni jagah theek hain. Society ke andar sochne samajhne aur jeene ke tareeqe yaqeenan mukhtalif rahenge, lekin phir bhi culture wo fabric hai jo darasal poori society ko aapas mein jode rakhta hai.</p>
+          <p class="dropped-note">✂ <strong>Trimmed:</strong> Dropped #174-178 (&#x27;Aakhri line&#x27; &amp; noise), #180-181 (&#x27;shared reality&#x27; replaced by #182 &#x27;similarities&#x27;), #187 (&#x27;fauqiyat&#x27; replaced by #188 &#x27;ahmiyat&#x27;), #190 &amp; #195-196 (&#x27;Aage aakhri hai&#x27;).</p>
+        </div>
+
+        <div class="cues-grid">
+          <div class="cue-item">
+            <span class="cue-label">Punch-In Zoom</span>
+            <span class="cue-val">Tier 2 (1.18x) -&gt; Tier 3 (1.32x on &#x27;Culture wo fabric hai&#x27;)</span>
+          </div>
+          <div class="cue-item">
+            <span class="cue-label">Transition Out</span>
+            <span class="cue-val"><span class="badge badge-coral">Diagonal Stripe Wipe (0.45s)</span></span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Motion Graphic / Concept Card (Crash Course Style)</span>
+            <span class="cue-val graphic-cue">Synthesis Banner: &#x27;COOPERATION vs DIVISION -&gt; CULTURE IS THE FABRIC THAT BINDS SOCIETY&#x27;</span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Audio &amp; SFX (-14.0 LUFS Dialogue)</span>
+            <span class="cue-val">Whoosh (-16 dBFS)</span>
+          </div>
+        </div>
+
+        <details class="cuts-details">
+          <summary>Exact Source Cut Intervals (15 segments · 1022.89s -&gt; 1126.55s)</summary>
+          <div class="cuts-list"><span class="cut-pill">1022.89–1024.27s</span> <span class="cut-pill">1025.01–1028.44s</span> <span class="cut-pill">1028.83–1033.72s</span> <span class="cut-pill">1053.92–1055.91s</span> <span class="cut-pill">1062.30–1064.89s</span> <span class="cut-pill">1069.48–1071.34s</span> <span class="cut-pill">1072.33–1074.12s</span> <span class="cut-pill">1085.02–1085.96s</span> <span class="cut-pill">1086.27–1089.54s</span> <span class="cut-pill">1092.81–1095.30s</span> <span class="cut-pill">1098.74–1100.32s</span> <span class="cut-pill">1116.17–1117.19s</span> <span class="cut-pill">1117.87–1121.02s</span> <span class="cut-pill">1121.37–1123.31s</span> <span class="cut-pill">1123.58–1126.55s</span></div>
+        </details>
+
+        <div class="review-bar">
+          <div class="btn-group">
+            <button type="button" class="btn btn-approve" onclick="setStatus('B20', 'approved')">✓ Approve</button>
+            <button type="button" class="btn btn-reject" onclick="setStatus('B20', 'rejected')">✕ Reject</button>
+            <button type="button" class="btn btn-reset" onclick="setStatus('B20', 'pending')">↺ Reset</button>
+          </div>
+          <div class="notes-wrap">
+            <textarea class="notes-input" placeholder="Add revision notes for B20 (e.g., tweak card wording, keep/cut a line, change zoom)..." oninput="setNote('B20', this.value)"></textarea>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article class="beat-card" data-beat="B21" data-status="pending">
+      <div class="beat-media">
+        <img src="thumbs/B21.jpg" alt="B21 preview frame" loading="lazy" />
+        <div class="media-overlay-top">
+          <span class="beat-id">B21</span>
+          <span class="tc-pill">11:09.21 → 11:36.71 (27.50s)</span>
+        </div>
+        <div class="media-overlay-bottom">
+          <span class="clip-pill">IMG_6801.MOV · 9 cuts</span>
+        </div>
+      </div>
+
+      <div class="beat-body">
+        <div class="beat-header">
+          <div>
+            <div class="section-label">11 · Recap &amp; Outro</div>
+            <h2 class="beat-title">Episode Recap &amp; Subscribe CTA</h2>
+          </div>
+          <div class="status-badge" data-status-label>PENDING</div>
+        </div>
+
+        <div class="spoken-box">
+          <div class="box-label">Spoken Lines (Clean Take)</div>
+          <p class="spoken-text">Aaj humne culture ke mukhtalif aqsaam ke baare mein seekha aur humne baat ki Low Culture aur High Culture ki. Humne culture ko subcultures mein taqseem karne ke mukhtalif tareeqon ke baare mein dekha. Humne culture ko dekhne ke mukhtalif nazariyat — Ethnocentrism aur Multiculturalism — ki baat ki. Humne countercultures ke role ki baat ki aur ye explore kiya ke kaise cultural change aati hai. Aakhir mein humne Structural Functionalism aur Conflict Theory se dekha ke society ke liye culture ka kya matlab hai. Subscribe karna mat bhooliyega!</p>
+          <p class="dropped-note">✂ <strong>Trimmed:</strong> Dropped #199 breath, #200 &amp; #202 &amp; #206 false starts, #211-212 (&#x27;Thank you / Shukriya bhai&#x27; off-mic).</p>
+        </div>
+
+        <div class="cues-grid">
+          <div class="cue-item">
+            <span class="cue-label">Punch-In Zoom</span>
+            <span class="cue-val">Tier 1 (1.00x Wide) -&gt; Tier 2 (1.18x on Subscribe CTA)</span>
+          </div>
+          <div class="cue-item">
+            <span class="cue-label">Transition Out</span>
+            <span class="cue-val"><span class="badge badge-slate">Fade to End Card</span></span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Motion Graphic / Concept Card (Crash Course Style)</span>
+            <span class="cue-val graphic-cue">Recap Checklist Card + End Card Lockup (HyperFrames/Remotion): Coral &#x27;SOCIOLOGY&#x27; Ribbon + Navy Banner + &#x27;SUBSCRIBE&#x27; Pill CTA</span>
+          </div>
+          <div class="cue-item cue-wide">
+            <span class="cue-label">Audio &amp; SFX (-14.0 LUFS Dialogue)</span>
+            <span class="cue-val">Outro Pop (-17 dBFS)</span>
+          </div>
+        </div>
+
+        <details class="cuts-details">
+          <summary>Exact Source Cut Intervals (9 segments · 1136.06s -&gt; 1214.67s)</summary>
+          <div class="cuts-list"><span class="cut-pill">1136.06–1141.77s</span> <span class="cut-pill">1157.02–1160.80s</span> <span class="cut-pill">1170.12–1175.42s</span> <span class="cut-pill">1181.94–1185.31s</span> <span class="cut-pill">1186.08–1187.92s</span> <span class="cut-pill">1197.50–1200.79s</span> <span class="cut-pill">1207.05–1209.52s</span> <span class="cut-pill">1212.36–1213.25s</span> <span class="cut-pill">1213.81–1214.67s</span></div>
+        </details>
+
+        <div class="review-bar">
+          <div class="btn-group">
+            <button type="button" class="btn btn-approve" onclick="setStatus('B21', 'approved')">✓ Approve</button>
+            <button type="button" class="btn btn-reject" onclick="setStatus('B21', 'rejected')">✕ Reject</button>
+            <button type="button" class="btn btn-reset" onclick="setStatus('B21', 'pending')">↺ Reset</button>
+          </div>
+          <div class="notes-wrap">
+            <textarea class="notes-input" placeholder="Add revision notes for B21 (e.g., tweak card wording, keep/cut a line, change zoom)..." oninput="setNote('B21', this.value)"></textarea>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    </main>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const STORAGE_KEY = 'storyboard_review_cultures_v1';
+    let state = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    let activeFilter = 'all';
+
+    function saveState() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      updateStats();
+      applyFilters();
+    }
+
+    function ensureBeat(bid) {
+      if (!state[bid]) state[bid] = { status: 'pending', note: '' };
+    }
+
+    function setStatus(bid, status) {
+      ensureBeat(bid);
+      state[bid].status = status;
+      renderCard(bid);
+      saveState();
+    }
+
+    function setNote(bid, val) {
+      ensureBeat(bid);
+      state[bid].note = val;
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    }
+
+    function renderCard(bid) {
+      const card = document.querySelector(`.beat-card[data-beat="${bid}"]`);
+      if (!card) return;
+      const st = (state[bid] && state[bid].status) || 'pending';
+      card.setAttribute('data-status', st);
+      card.querySelector('[data-status-label]').textContent = st.toUpperCase();
+      const ta = card.querySelector('.notes-input');
+      if (state[bid] && state[bid].note && ta.value !== state[bid].note) {
+        ta.value = state[bid].note;
+      }
+    }
+
+    function updateStats() {
+      const cards = document.querySelectorAll('.beat-card');
+      let approved = 0, rejected = 0;
+      cards.forEach(c => {
+        const st = c.getAttribute('data-status');
+        if (st === 'approved') approved++;
+        if (st === 'rejected') rejected++;
+      });
+      document.getElementById('progressStat').textContent =
+        `${approved} / ${cards.length} Approved` + (rejected ? ` · ${rejected} Rejected` : '');
+    }
+
+    function setFilter(filter, btn) {
+      activeFilter = filter;
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      applyFilters();
+    }
+
+    function applyFilters() {
+      const q = document.getElementById('searchInput').value.trim().toLowerCase();
+      document.querySelectorAll('.beat-card').forEach(c => {
+        const st = c.getAttribute('data-status');
+        const text = c.innerText.toLowerCase();
+        const matchFilter = activeFilter === 'all' || st === activeFilter;
+        const matchQuery = !q || text.includes(q);
+        c.style.display = (matchFilter && matchQuery) ? 'grid' : 'none';
+      });
+    }
+
+    function approveAll() {
+      document.querySelectorAll('.beat-card').forEach(c => {
+        const bid = c.getAttribute('data-beat');
+        ensureBeat(bid);
+        if (state[bid].status === 'pending') state[bid].status = 'approved';
+        renderCard(bid);
+      });
+      saveState();
+      showToast('All pending beats marked Approved!');
+    }
+
+    function exportFeedback() {
+      const payload = { project: 'Cultures_Subcultures_Countercultures', reviewed_at: new Date().toISOString(), beats: state };
+      const jsonStr = JSON.stringify(payload, null, 2);
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(jsonStr).then(() => showToast('Review JSON copied to clipboard!'));
+      } else {
+        prompt('Copy Review JSON:', jsonStr);
+      }
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.style.display = 'block';
+      setTimeout(() => t.style.display = 'none', 2600);
+    }
+
+    document.querySelectorAll('.beat-card').forEach(c => renderCard(c.getAttribute('data-beat')));
+    updateStats();
+  </script>
+</body>
+</html>

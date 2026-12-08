@@ -1,0 +1,3 @@
+POSTION 2014.2 449.7
+SCALE 339.1
+Limit the frame size within this range, you can go below this range but not above

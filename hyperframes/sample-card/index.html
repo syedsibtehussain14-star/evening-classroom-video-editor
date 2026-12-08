@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1280, height=720" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #0b1120;
+        --ink: #f8fafc;
+        --accent: #38bdf8;
+        --font-display: system-ui, -apple-system, 'Segoe UI', sans-serif;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1280px;
+        height: 720px;
+        overflow: hidden;
+        background: linear-gradient(135deg, #0b1120 0%, #172554 100%);
+      }
+      #root {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: var(--font-display);
+      }
+      .card {
+        width: 860px;
+        padding: 48px 56px;
+        border-radius: 28px;
+        background: rgba(15, 23, 42, 0.88);
+        border: 2px solid rgba(56, 189, 248, 0.45);
+        box-shadow: 0 24px 80px rgba(0, 0, 0, 0.5);
+      }
+      .badge {
+        display: inline-block;
+        padding: 8px 18px;
+        border-radius: 999px;
+        background: rgba(56, 189, 248, 0.18);
+        color: var(--accent);
+        font-size: 18px;
+        font-weight: 700;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        margin-bottom: 20px;
+      }
+      #title {
+        color: var(--ink);
+        font-size: 52px;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        margin-bottom: 14px;
+      }
+      #subtitle {
+        color: #cbd5e1;
+        font-size: 26px;
+        line-height: 1.45;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="2"
+      data-width="1280"
+      data-height="720"
+    >
+      <div class="card clip" data-start="0" data-duration="2" data-track-index="0">
+        <div class="badge">HyperFrames Engine</div>
+        <h1 id="title">Styled Overlay &amp; Graphic Card</h1>
+        <p id="subtitle">Deterministic HTML/CSS + GSAP rendering pipeline ready.</p>
+      </div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo(
+        '.card',
+        { opacity: 0, y: 36, scale: 0.96 },
+        { opacity: 1, y: 0, scale: 1, duration: 0.65, ease: 'power3.out' },
+        0
+      );
+      window.__timelines = window.__timelines || {};
+      window.__timelines['main'] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
